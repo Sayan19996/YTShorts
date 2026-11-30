@@ -39,7 +39,7 @@ def relevant_chars(scene_prompt):
 
 def cloudflare(prompt, i):
     r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{CF_ACC}/ai/run/@cf/black-forest-labs/flux-1-schnell",
-                      headers={"Authorization": f"Bearer {CF_TOK}"}, json={"prompt": prompt[:2000], "steps": 8, "seed": seed + i}, timeout=120)
+                      headers={"Authorization": f"Bearer {CF_TOK}"}, json={"prompt": prompt[:2000], "steps": 8}, timeout=120)
     if r.status_code != 200:
         return None, f"HTTP {r.status_code} {r.text[:120]}"
     img = r.json().get("result", {}).get("image")
