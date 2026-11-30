@@ -85,10 +85,9 @@ jobs:
             gh release create "yt-$ID" "out/$ID.mp4" --title "$(cat title.txt)" --notes-file notes.md
             echo "url=https://github.com/${{ github.repository }}/releases/download/yt-$ID/$ID.mp4" >> "$GITHUB_OUTPUT"
           else
-            # dry runs go to one shared pre-release, so they never look like a new post
-            gh release view renders >/dev/null 2>&1 || gh release create renders --prerelease --title "Dry-run renders" --notes "Not posted to YouTube."
-            gh release upload renders "out/$ID.mp4" --clobber
-            echo "url=https://github.com/${{ github.repository }}/releases/download/renders/$ID.mp4" >> "$GITHUB_OUTPUT"
+            # dry runs go to the existing "preview" pre-release, so they never look like a new post
+            gh release upload preview "out/$ID.mp4" --clobber
+            echo "url=https://github.com/${{ github.repository }}/releases/download/preview/$ID.mp4" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Post to YouTube

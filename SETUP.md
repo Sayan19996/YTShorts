@@ -8,7 +8,7 @@ Webhooks are a paid Zapier feature, so by default each real post creates a GitHu
 1. Trigger: **GitHub → New Release**, repo `Sayan19996/YTShorts`.
 2. Action: **YouTube → Upload Video**: Title = release Name, Description = release Body,
    Video = the release asset's download URL, Privacy = Public, Made for kids = No.
-Dry runs and previews only update the existing `renders` / `preview` pre-releases, so they never post.
+Dry runs and previews only update the existing `preview` pre-release, so they never post.
 Zapier's free plan checks every 15 minutes, so a video goes live up to 15 minutes after the workflow.
 
 ## Route A: Zapier (recommended, videos can go public right away)
