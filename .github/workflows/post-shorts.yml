@@ -61,7 +61,11 @@ jobs:
       - name: Narration
         run: python scripts/tts.py stories/${{ steps.pick.outputs.id }}.json
 
-      - name: Paint scenes (free AI images; failed scenes fall back to cartoon props)
+      - name: Paint scenes (free AI images)
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
         run: python scripts/images.py stories/${{ steps.pick.outputs.id }}.json
 
       - name: Render

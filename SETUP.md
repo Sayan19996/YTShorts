@@ -25,6 +25,17 @@ Needs a Zapier plan that includes Webhooks by Zapier.
 
 This route sets `containsSyntheticMedia: true` (YouTube's AI disclosure) on each upload.
 
+## Realistic painted scenes (free)
+
+Each scene is painted by a free image model. Without any key, the workflow uses Pollinations' anonymous tier,
+which is heavily rate limited (expect several scenes to fail and reuse a neighbouring image).
+For reliable images, add one of these:
+
+- **Cloudflare Workers AI (recommended, free daily allowance):** create a free Cloudflare account, copy your
+  Account ID from the dashboard, and create an API token with the "Workers AI" template.
+  Add secrets `CF_ACCOUNT_ID` and `CF_API_TOKEN`.
+- **Pollinations:** sign in at https://auth.pollinations.ai for a free token, add secret `POLLINATIONS_TOKEN`.
+
 ## Optional: endless stories
 
 Add `ANTHROPIC_API_KEY` and the workflow asks Claude for a new story whenever fewer than 6 are queued.

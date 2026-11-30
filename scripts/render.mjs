@@ -27,9 +27,17 @@ if (hasVO) story.scenes.forEach((s, i) => { const d = probe(vo[i]); s.speech = d
 console.log(hasVO ? 'Using narration timing' : 'No narration found: captions-only timing');
 
 // painted scene images from scripts/images.py, if present
-let painted = 0;
-story.scenes.forEach((s, i) => { const f = path.join(BUILD, `img_${i}.jpg`); if (fs.existsSync(f)) { s.imageUrl = pathToFileURL(f).href; painted++; } });
-console.log(`${painted}/${story.scenes.length} scenes painted, the rest use cartoon props`);
+const imgs = story.scenes.map((_, i) => path.join(BUILD, `img_${i}.jpg`)).map(f => (fs.existsSync(f) ? f : null));
+const painted = imgs.filter(Boolean).length;
+if (painted) {
+  // never mix painted and cartoon scenes: a scene without its own painting borrows the nearest one
+  story.scenes.forEach((s, i) => {
+    let f = imgs[i];
+    for (let d = 1; !f && d < imgs.length; d++) f = imgs[i - d] || imgs[i + d];
+    s.imageUrl = pathToFileURL(f).href;
+  });
+}
+console.log(painted ? `${painted}/${story.scenes.length} scenes painted (missing ones reuse a neighbour)` : 'No paintings: using cartoon props');
 
 // 2. frames -> video
 const browser = await chromium.launch();
