@@ -61,6 +61,9 @@ jobs:
       - name: Narration
         run: python scripts/tts.py stories/${{ steps.pick.outputs.id }}.json
 
+      - name: Paint scenes (free AI images; failed scenes fall back to cartoon props)
+        run: python scripts/images.py stories/${{ steps.pick.outputs.id }}.json
+
       - name: Render
         run: node scripts/render.mjs stories/${{ steps.pick.outputs.id }}.json
 

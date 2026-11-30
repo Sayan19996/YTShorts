@@ -71,7 +71,8 @@
           "delay": 1.2
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "ten blazing suns in the sky above a scorched ancient Chinese landscape"
     },
     {
       "text": "The suns were ten brothers, sun-birds who were meant to take turns crossing the sky, one per day.",
@@ -95,7 +96,8 @@
           "loop": "spin",
           "delay": 1.0
         }
-      ]
+      ],
+      "image": "ten golden three-legged sun-birds perched on a giant mulberry tree in the eastern sea"
     },
     {
       "text": "But one morning, all ten rose at once. Rivers boiled. Crops burned. People were dying.",
@@ -131,7 +133,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 1.5
+      "shakeAt": 1.5,
+      "image": "ancient Chinese village burning under ten suns, cracked earth, dried river, people shielding their eyes"
     },
     {
       "text": "The great archer Hou Yi raised his bow. Arrow after arrow, sun after sun fell from the sky as a burning bird.",
@@ -162,7 +165,8 @@
         "flash"
       ],
       "flashAt": 2.8,
-      "particles": "embers"
+      "particles": "embers",
+      "image": "legendary Chinese archer in red armor drawing a giant bow and shooting an arrow at the burning suns"
     },
     {
       "text": "He stopped at nine. One sun had to stay, or the world would freeze.",
@@ -187,7 +191,8 @@
           "body": "#b91c1c",
           "hair": "#111827"
         }
-      ]
+      ],
+      "image": "the archer lowering his bow as one single sun remains in a clear sky, nine dead sun-birds fallen to earth"
     },
     {
       "text": "But the suns' father was a god. As punishment, Hou Yi lost his place in heaven, and lived the rest of his life as a mortal. Follow for one legend a day.",
@@ -213,7 +218,9 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "the archer standing alone under the moon on a mountain, looking up sadly at the sky"
     }
-  ]
+  ],
+  "characters": "Hou Yi: legendary Chinese archer with red armor, long black hair tied up, holding a great bow."
 }

@@ -12,6 +12,8 @@
   #sky { position: absolute; inset: 0; }
   #world { position: absolute; inset: 0; transform-origin: 540px 900px; }
   #world svg.layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  #world img.paint { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; transform-origin: 540px 800px; }
+  #shade { position: absolute; left: 0; right: 0; bottom: 0; height: 760px; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.8) 100%); }
   #particles { position: absolute; inset: 0; pointer-events: none; }
   #vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,.65) 100%); }
   #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
@@ -33,6 +35,7 @@
 <main id="stage">
   <div id="sky"></div>
   <div id="world"></div>
+  <div id="shade"></div>
   <canvas id="particles" width="1080" height="1920"></canvas>
   <div id="vignette"></div>
   <div id="chip"></div>
@@ -92,8 +95,17 @@ function setup(story) {
     const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     svg.setAttribute('class', 'layer'); svg.setAttribute('viewBox', '0 0 1080 1920');
     svg.style.display = 'none';
-    svg.innerHTML = groundFor(sc.bg, story.palette) + (sc.props || []).map((p, k) =>
-      `<g data-k="${k}"><g class="inner">${PROPS[p.type] ? PROPS[p.type](p.color || story.palette?.accent || '#ffd34d', p) : ''}</g></g>`).join('');
+    if (sc.imageUrl) {
+      // painted scene: full-bleed illustration with slow Ken Burns motion, cartoon props skipped
+      const img = document.createElement('img');
+      img.src = sc.imageUrl; img.className = 'paint'; img.style.display = 'none';
+      document.getElementById('world').appendChild(img);
+      item.img = img; item.props = [];
+      svg.innerHTML = '';
+    } else {
+      svg.innerHTML = groundFor(sc.bg, story.palette) + (sc.props || []).map((p, k) =>
+        `<g data-k="${k}"><g class="inner">${PROPS[p.type] ? PROPS[p.type](p.color || story.palette?.accent || '#ffd34d', p) : ''}</g></g>`).join('');
+    }
     document.getElementById('world').appendChild(svg);
     item.svg = svg;
     return item;
@@ -168,7 +180,14 @@ function renderAt(t) {
   const sky = document.getElementById('sky');
   sky.style.background = `linear-gradient(180deg, ${c[0]} 0%, ${c[1]} 72%, ${c[2]} 100%)`;
   // layers
-  for (const s of TL) s.svg.style.display = s === sc ? 'block' : 'none';
+  for (const s of TL) { s.svg.style.display = s === sc ? 'block' : 'none'; if (s.img) s.img.style.display = s === sc ? 'block' : 'none'; }
+  if (sc.img) {
+    // Ken Burns: alternate zoom direction and pan side per scene
+    const pr = clamp(lt / sc.dur, 0, 1), dir = sc.i % 2 ? -1 : 1;
+    const z0 = sc.i % 2 ? 1.2 : 1.06, z1 = sc.i % 2 ? 1.06 : 1.2;
+    const zz = z0 + (z1 - z0) * pr;
+    sc.img.style.transform = `translate(${dir * (pr - 0.5) * 50}px, ${(0.5 - pr) * 30}px) scale(${zz})`;
+  }
   sc.svg.querySelectorAll(':scope > g[data-k]').forEach(g => {
     const k = +g.dataset.k, p = sc.props[k], a = anim(p, lt, k);
     g.setAttribute('transform', `translate(${a.x} ${a.y}) rotate(${a.r}) scale(${a.s * (p.flip ? -1 : 1)} ${a.s})`);

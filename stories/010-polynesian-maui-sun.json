@@ -44,7 +44,8 @@
           "delay": 2.0
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "Polynesian demigod with tattoos holding a woven rope lasso around the blazing sun"
     },
     {
       "text": "Back then, the sun raced across the sky. Days were so short, Maui's mother could never dry her cloth before night fell.",
@@ -71,7 +72,8 @@
           "hair": "#111827",
           "beard": false
         }
-      ]
+      ],
+      "image": "sun racing across the sky over a Polynesian island, a woman hanging tapa cloth that will not dry"
     },
     {
       "text": "So Maui made ropes, some say from his sister's hair, and climbed the great mountain where the sun rose.",
@@ -105,7 +107,8 @@
           "hair": "#111827"
         }
       ],
-      "particles": "stars"
+      "particles": "stars",
+      "image": "the demigod and his brothers climbing a huge volcano at night carrying woven ropes"
     },
     {
       "text": "At dawn, the first rays crept over the edge. Maui threw his lasso and caught them, one by one.",
@@ -143,7 +146,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 3.4
+      "shakeAt": 3.4,
+      "image": "the demigod lassoing the rays of the rising sun from the volcano rim"
     },
     {
       "text": "The sun begged to be freed. Maui made a deal: go slowly for half of the year.",
@@ -168,7 +172,8 @@
           "body": "#0e7490",
           "hair": "#111827"
         }
-      ]
+      ],
+      "image": "the sun pleading with the tattooed demigod who holds the ropes tight, golden sky"
     },
     {
       "text": "That's why summer days are long. The Hawaiians named that mountain Haleakalā: the house of the sun. Follow for one legend a day.",
@@ -192,7 +197,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "sunrise over the Haleakala volcano crater, long golden day"
     }
-  ]
+  ],
+  "characters": "Maui: Polynesian demigod, muscular, traditional tattoos, long dark hair, holding woven ropes."
 }

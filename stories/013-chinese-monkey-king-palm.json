@@ -46,7 +46,8 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "Monkey King with golden fur flying on a cloud toward a giant glowing palm"
     },
     {
       "text": "Sun Wukong had wrecked heaven. He ate the peaches of immortality, and no god could stop him.",
@@ -74,7 +75,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 1.2
+      "shakeAt": 1.2,
+      "image": "the Monkey King causing chaos in the heavenly palace, gods fleeing"
     },
     {
       "text": "Then the Buddha offered a bet. If you can leap out of my palm, heaven is yours.",
@@ -102,7 +104,8 @@
           "skin": "#facc15"
         }
       ],
-      "particles": "sparkle"
+      "particles": "sparkle",
+      "image": "the Buddha seated on a lotus, smiling serenely, holding out his palm"
     },
     {
       "text": "The monkey laughed. One somersault could carry him over a hundred thousand miles. He leapt and flew, to five giant pillars at the end of the world.",
@@ -127,7 +130,8 @@
         }
       ],
       "particles": "stars",
-      "camera": "panRight"
+      "camera": "panRight",
+      "image": "the Monkey King somersaulting across the sky to five giant pillars at the end of the world"
     },
     {
       "text": "To prove he was there, he wrote his name on a pillar. And then, being a monkey, he peed on it.",
@@ -152,7 +156,8 @@
           "delay": 3.5
         }
       ],
-      "particles": "stars"
+      "particles": "stars",
+      "image": "the Monkey King writing his name on a huge stone pillar with a brush"
     },
     {
       "text": "He flew back to claim his prize. The Buddha opened his hand. On his finger was the monkey's name, still wet. Follow for one legend a day.",
@@ -178,7 +183,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "the Buddha's giant open hand, the monkey's name written on one finger, tiny monkey king astonished"
     }
-  ]
+  ],
+  "characters": "Sun Wukong: Monkey King with golden fur, golden headband, red and gold armor, staff."
 }

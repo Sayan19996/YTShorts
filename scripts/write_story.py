@@ -25,6 +25,7 @@ class Prop(BaseModel):
 
 class Scene(BaseModel):
     text: str
+    image: str
     bg: Literal["night", "dawn", "fire", "sea", "storm", "space", "forest", "gold", "desert", "under"]
     camera: Optional[Literal["zoomIn", "zoomOut", "panLeft", "panRight"]] = None
     particles: Optional[Literal["snow", "embers", "stars", "rain", "sparkle", "bubbles"]] = None
@@ -36,6 +37,7 @@ class YT(BaseModel):
 
 class Story(BaseModel):
     slug: str; culture: str; hook: str; accent: str
+    characters: str
     youtube: YT
     scenes: List[Scene]
 
@@ -66,6 +68,8 @@ Rules:
 - hook: 3 to 6 words in capitals, shown on screen in scene 1.
 - youtube.title: under 90 characters, curiosity-driven, ends with "#shorts #mythology". description: 2 to 3 sentences, the source, then "Animated with AI-assisted tools." and hashtags.
 - accent: a hex color that fits the culture.
+- characters: one or two sentences describing each main character's fixed look (age, hair, clothing, colors), reused in every image prompt so they stay consistent.
+- Each scene's image: a one-sentence prompt for a painted illustration of that moment, naming characters by their look, with no text in the image.
 
 Stories already made (do not repeat):
 {used}
@@ -81,7 +85,7 @@ Here is a finished example for the format and tone (its keys differ slightly fro
     s = resp.parsed_output
     n = max([int(f.stem[:3]) for f in files if f.stem[:3].isdigit()] + [0]) + 1
     sid = f"{n:03d}-{re.sub(r'[^a-z0-9]+', '-', s.slug.lower()).strip('-')}"
-    out = {"id": sid, "culture": s.culture, "hook": s.hook, "voice": "en-GB-RyanNeural", "palette": {"accent": s.accent},
+    out = {"id": sid, "culture": s.culture, "hook": s.hook, "characters": s.characters, "voice": "en-GB-RyanNeural", "palette": {"accent": s.accent},
            "youtube": s.youtube.model_dump(),
            "scenes": [{**sc.model_dump(exclude_none=True, exclude={"props"}),
                        "props": [{("in" if k == "in_" else k): v for k, v in p.model_dump(exclude_none=True).items()} for p in sc.props]}

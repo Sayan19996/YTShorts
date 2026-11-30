@@ -36,7 +36,8 @@
         }
       ],
       "particles": "embers",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "giant sacred bonfire burning at night in front of the pyramids of Teotihuacan"
     },
     {
       "text": "The world was dark. The gods gathered at Teotihuacan and built a great fire. One of them had to jump in and become the new sun.",
@@ -59,7 +60,8 @@
           "delay": 1.2
         }
       ],
-      "particles": "embers"
+      "particles": "embers",
+      "image": "Aztec gods gathered around a massive sacred fire at Teotihuacan in total darkness"
     },
     {
       "text": "The proud, rich god Tecciztecatl volunteered. But at the edge of the flames, he froze. Four times.",
@@ -84,7 +86,8 @@
           "loop": "pulse"
         }
       ],
-      "particles": "embers"
+      "particles": "embers",
+      "image": "proud Aztec god in quetzal feathers and gold jewelry hesitating at the edge of a roaring fire"
     },
     {
       "text": "Then the poor, sick god Nanahuatzin closed his eyes and jumped. He rose into the sky as the blazing sun.",
@@ -116,7 +119,8 @@
       ],
       "flashAt": 3.2,
       "shakeAt": 3.2,
-      "particles": "embers"
+      "particles": "embers",
+      "image": "humble thin Aztec god leaping into the sacred fire and rising into the sky as a blazing new sun"
     },
     {
       "text": "Ashamed, Tecciztecatl jumped after him, and became a second sun, just as bright.",
@@ -140,7 +144,8 @@
           "delay": 1.8,
           "color": "#e5e7eb"
         }
-      ]
+      ],
+      "image": "two equally bright suns rising over the pyramids of Teotihuacan"
     },
     {
       "text": "The gods were annoyed. One threw a rabbit at his face, dimming his light. He became the moon, and the Aztecs saw that rabbit in it every night. Follow for one legend a day.",
@@ -166,7 +171,9 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "full moon with the silhouette of a rabbit on it over Aztec pyramids at night"
     }
-  ]
+  ],
+  "characters": "Nanahuatzin: humble Aztec god, thin, covered in sores, plain cloth. Tecciztecatl: proud Aztec god in quetzal feathers and gold."
 }

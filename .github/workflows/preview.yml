@@ -2,6 +2,9 @@ name: Preview render (with voiceover)
 
 # Renders one story with narration and music on every PR push, and uploads the MP4 as an artifact.
 # Nothing is posted to YouTube.
+permissions:
+  contents: write
+
 on:
   pull_request:
   workflow_dispatch:
@@ -25,7 +28,7 @@ jobs:
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q edge-tts numpy
+          pip install -q edge-tts numpy requests
           mkdir -p ~/.local/share/fonts
           curl -sSL -o ~/.local/share/fonts/Bangers-Regular.ttf https://github.com/google/fonts/raw/main/ofl/bangers/Bangers-Regular.ttf
           fc-cache -f
@@ -34,9 +37,15 @@ jobs:
           ID="${{ inputs.story }}"
           [ -z "$ID" ] && ID=$(ls stories | head -1 | sed 's/.json$//')
           python scripts/tts.py "stories/$ID.json"
+          python scripts/images.py "stories/$ID.json"
           node scripts/render.mjs "stories/$ID.json"
       - uses: actions/upload-artifact@v4
         with:
           name: preview-video
           path: out/*.mp4
           retention-days: 14
+      - name: Attach to the "preview" pre-release (easy to download and watch)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view preview >/dev/null 2>&1 || gh release create preview --prerelease --title "Latest preview render" --notes "Overwritten by every preview run. Not posted to YouTube."
+          gh release upload preview out/*.mp4 --clobber

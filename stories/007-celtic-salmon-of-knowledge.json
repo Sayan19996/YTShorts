@@ -45,7 +45,8 @@
           "delay": 2.4
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "a glowing silver salmon leaping from a misty Irish river at dawn"
     },
     {
       "text": "A salmon lived in the River Boyne. It had eaten nine hazelnuts of wisdom, and whoever ate it first would know everything.",
@@ -70,7 +71,8 @@
           "delay": 0.8
         }
       ],
-      "particles": "bubbles"
+      "particles": "bubbles",
+      "image": "a magical salmon eating hazelnuts that fall from a hazel tree into a sacred pool"
     },
     {
       "text": "An old poet hunted it for seven long years. At last, he caught it.",
@@ -95,7 +97,8 @@
           "delay": 3.0,
           "body": "#f472b6"
         }
-      ]
+      ],
+      "image": "old Irish poet with long white beard catching a glowing salmon on the riverbank"
     },
     {
       "text": "He gave it to his young apprentice, Fionn, to cook. With one strict rule: do not eat a single bite.",
@@ -132,7 +135,8 @@
           "body": "#f472b6"
         }
       ],
-      "particles": "embers"
+      "particles": "embers",
+      "image": "Irish boy with red-blond hair cooking a salmon on a spit over a campfire in the forest"
     },
     {
       "text": "A blister rose on the fish's skin. Fionn pressed it down, burned his thumb, and stuck it in his mouth.",
@@ -161,7 +165,8 @@
       ],
       "shakeAt": 2.8,
       "flashAt": 2.8,
-      "particles": "embers"
+      "particles": "embers",
+      "image": "close up of the boy's thumb touching the hot fish skin, sizzling, then putting his thumb in his mouth"
     },
     {
       "text": "The wisdom went to him instead. For the rest of his life, Fionn only had to bite his thumb to know the answer. Follow for one legend a day.",
@@ -181,7 +186,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "the boy with red-blond hair glowing with wisdom, standing tall in a misty Irish forest"
     }
-  ]
+  ],
+  "characters": "Fionn: Irish boy with red-blond hair in a green tunic. Finn Eces: old Irish poet with long white beard and grey cloak."
 }

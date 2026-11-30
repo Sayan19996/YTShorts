@@ -26,12 +26,18 @@ const hasVO = vo.every(f => fs.existsSync(f) && fs.statSync(f).size > 1000);
 if (hasVO) story.scenes.forEach((s, i) => { const d = probe(vo[i]); s.speech = d; s.duration = d + 0.45; s.lead = 0.1; });
 console.log(hasVO ? 'Using narration timing' : 'No narration found: captions-only timing');
 
+// painted scene images from scripts/images.py, if present
+let painted = 0;
+story.scenes.forEach((s, i) => { const f = path.join(BUILD, `img_${i}.jpg`); if (fs.existsSync(f)) { s.imageUrl = pathToFileURL(f).href; painted++; } });
+console.log(`${painted}/${story.scenes.length} scenes painted, the rest use cartoon props`);
+
 // 2. frames -> video
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await page.goto(pathToFileURL(path.join(ROOT, 'template', 'short.html')).href);
 await page.evaluate(() => document.fonts.ready);
 const info = await page.evaluate(s => window.setup(s), story);
+await page.evaluate(() => Promise.all([...document.images].map(i => i.decode().catch(() => {}))));
 const frames = Math.ceil(info.total * FPS);
 console.log(`Duration ${info.total.toFixed(1)}s, ${frames} frames`);
 if (info.total > 59) console.warn('WARNING: over 59s, YouTube may not treat this as a Short');

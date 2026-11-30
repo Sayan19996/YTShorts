@@ -44,7 +44,8 @@
           "delay": 1.0
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "divine monkey child with golden-orange fur leaping toward an enormous blazing red sun in the sky"
     },
     {
       "text": "He was Hanuman, son of the wind god Vayu. One morning he woke up hungry, saw the glowing red sun, and thought it was a ripe mango.",
@@ -69,7 +70,8 @@
           "color": "#ef4444"
         }
       ],
-      "particles": "sparkle"
+      "particles": "sparkle",
+      "image": "baby monkey god with golden fur sitting on a forest tree at dawn, staring hungrily at a huge red rising sun that looks like a mango"
     },
     {
       "text": "So he leapt. Thousands of miles into the sky, mouth wide open.",
@@ -94,7 +96,8 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "the divine monkey child flying through the clouds toward the sun, mouth wide open, the earth far below"
     },
     {
       "text": "The gods panicked. Indra, king of heaven, hurled his thunderbolt and struck the child on the jaw.",
@@ -135,7 +138,8 @@
       ],
       "flashAt": 3.4,
       "shakeAt": 3.4,
-      "particles": "rain"
+      "particles": "rain",
+      "image": "Indra, king of the gods on a white elephant among storm clouds, hurling a crackling thunderbolt"
     },
     {
       "text": "Furious, the wind god stopped all air in the world, until the gods healed his son and blessed him with mighty powers.",
@@ -161,7 +165,8 @@
           "loop": "bob",
           "delay": 3.5
         }
-      ]
+      ],
+      "image": "the wind god cradling his injured monkey child in a cave while the gods bow and bless him with light"
     },
     {
       "text": "His jaw stayed marked forever. In Sanskrit, jaw is hanu. That's how Hanuman got his name. Follow for one legend a day.",
@@ -187,7 +192,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "young Hanuman with golden fur standing proudly on a mountain top, strong and smiling, sunrise behind him"
     }
-  ]
+  ],
+  "characters": "Hanuman: divine monkey child with golden-orange fur and a red loincloth. Indra: king of gods with golden crown riding a white elephant, holding a thunderbolt."
 }

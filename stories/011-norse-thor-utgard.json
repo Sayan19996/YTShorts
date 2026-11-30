@@ -49,7 +49,8 @@
       "fx": [
         "flash"
       ],
-      "flashAt": 1.2
+      "flashAt": 1.2,
+      "image": "Thor, red-bearded Norse thunder god, holding his hammer, lightning in a stormy sky"
     },
     {
       "text": "At the giant king's hall, Thor had to empty a drinking horn. Three huge gulps. The level barely dropped.",
@@ -74,7 +75,8 @@
           "hair": "#ea580c"
         }
       ],
-      "particles": "embers"
+      "particles": "embers",
+      "image": "Thor drinking from a giant horn in a giant king's torchlit feasting hall"
     },
     {
       "text": "Next, lift the king's grey cat. Thor heaved with all his strength. It raised just one paw.",
@@ -104,7 +106,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 2.5
+      "shakeAt": 2.5,
+      "image": "Thor straining to lift a giant grey cat in a hall full of laughing giants"
     },
     {
       "text": "Last, wrestle the king's old nurse. She brought the mighty Thor down onto one knee.",
@@ -132,7 +135,8 @@
           "body": "#b91c1c",
           "hair": "#ea580c"
         }
-      ]
+      ],
+      "image": "an old woman wrestling Thor down onto one knee"
     },
     {
       "text": "Next morning, the giant confessed. It was all an illusion. The horn was connected to the sea, and Thor drank so much, he created the tides.",
@@ -156,7 +160,8 @@
         }
       ],
       "particles": "bubbles",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "a drinking horn connected to the ocean, waves pulling back, tides forming"
     },
     {
       "text": "The cat was the World Serpent, wrapped around the Earth. And the old woman was Old Age, who beats everyone in the end. Follow for one legend a day.",
@@ -182,7 +187,9 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "the world serpent coiled around the Earth in space"
     }
-  ]
+  ],
+  "characters": "Thor: Norse thunder god, red hair and beard, chainmail, hammer Mjolnir. Utgarda-Loki: giant king with sly smile."
 }
