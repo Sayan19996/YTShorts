@@ -2,6 +2,15 @@
 
 The workflow needs one of two posting routes. Add secrets in **GitHub > YTShorts > Settings > Secrets and variables > Actions**.
 
+## Route 0: free Zapier plan (default, no secret needed)
+Webhooks are a paid Zapier feature, so by default each real post creates a GitHub Release named `yt-<id>`
+(title = YouTube title, notes = description, the MP4 attached). One free two-step Zap posts it:
+1. Trigger: **GitHub → New Release**, repo `Sayan19996/YTShorts`.
+2. Action: **YouTube → Upload Video**: Title = release Name, Description = release Body,
+   Video = the release asset's download URL, Privacy = Public, Made for kids = No.
+Dry runs and previews only update the existing `renders` / `preview` pre-releases, so they never post.
+Zapier's free plan checks every 15 minutes, so a video goes live up to 15 minutes after the workflow.
+
 ## Route A: Zapier (recommended, videos can go public right away)
 
 Zapier's YouTube app is verified by Google, so its uploads are not locked to private.

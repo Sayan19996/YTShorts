@@ -73,12 +73,23 @@ jobs:
 
       - name: Attach MP4 to a GitHub Release (keeps videos out of git history)
         id: rel
-        env: { GH_TOKEN: "${{ github.token }}" }
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POSTING: ${{ github.event_name == 'schedule' || inputs.dry_run == false }}
         run: |
           ID=${{ steps.pick.outputs.id }}
-          gh release create "short-$ID" "out/$ID.mp4" --title "$ID" --notes "Rendered $(date -u +%F)" \
-            || gh release upload "short-$ID" "out/$ID.mp4" --clobber
-          echo "url=https://github.com/${{ github.repository }}/releases/download/short-$ID/$ID.mp4" >> "$GITHUB_OUTPUT"
+          if [ "$POSTING" = "true" ]; then
+            # A brand-new "yt-<id>" release is the signal the free Zapier "GitHub: New Release" Zap
+            # watches: its title becomes the YouTube title, its notes the description, its MP4 the video.
+            python -c "import json;y=json.load(open('stories/$ID.json'))['youtube'];open('title.txt','w').write(y['title'][:100]);open('notes.md','w').write(y['description'])"
+            gh release create "yt-$ID" "out/$ID.mp4" --title "$(cat title.txt)" --notes-file notes.md
+            echo "url=https://github.com/${{ github.repository }}/releases/download/yt-$ID/$ID.mp4" >> "$GITHUB_OUTPUT"
+          else
+            # dry runs go to one shared pre-release, so they never look like a new post
+            gh release view renders >/dev/null 2>&1 || gh release create renders --prerelease --title "Dry-run renders" --notes "Not posted to YouTube."
+            gh release upload renders "out/$ID.mp4" --clobber
+            echo "url=https://github.com/${{ github.repository }}/releases/download/renders/$ID.mp4" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Post to YouTube
         id: yt
