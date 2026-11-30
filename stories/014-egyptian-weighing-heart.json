@@ -1,0 +1,184 @@
+{
+  "id": "014-egyptian-weighing-heart",
+  "culture": "Egyptian",
+  "hook": "YOUR HEART VS. A FEATHER",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#eab308"
+  },
+  "youtube": {
+    "title": "Ancient Egyptians Believed Your Heart Was Weighed After Death ⚖️ #shorts #mythology",
+    "description": "In the Hall of Two Truths, the heart of the dead was weighed against the feather of Ma'at, with Ammit waiting for any heart that failed. Source: the Book of the Dead, Spell 125 and its vignettes.\n\nAnimated with AI-assisted tools.\n\n#egyptianmythology #anubis #maat #ammit #bookofthedead #shorts",
+    "tags": [
+      "egyptian mythology",
+      "anubis",
+      "maat",
+      "ammit",
+      "book of the dead",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Ancient Egyptians believed that after you die, your heart is weighed against a feather.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "heart",
+          "x": 330,
+          "y": 950,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "bob"
+        },
+        {
+          "type": "bird",
+          "x": 760,
+          "y": 950,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "bob",
+          "delay": 1.8,
+          "body": "#f5f5f4"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle"
+    },
+    {
+      "text": "The jackal-headed god Anubis leads you into the Hall of Two Truths, in front of forty-two judges.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 850,
+          "s": 0.9,
+          "in": "fade"
+        },
+        {
+          "type": "wolf",
+          "x": 540,
+          "y": 1180,
+          "s": 0.6,
+          "in": "left",
+          "loop": "breathe",
+          "delay": 0.8,
+          "body": "#111827",
+          "eyes": "#facc15"
+        }
+      ],
+      "particles": "sparkle"
+    },
+    {
+      "text": "You must swear you never stole, never lied, never caused anyone pain.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "scroll",
+          "x": 540,
+          "y": 950,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "sway",
+          "label": "I SWEAR"
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "Then your heart goes on the scale. Against the feather of Ma'at, goddess of truth.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "heart",
+          "x": 330,
+          "y": 1000,
+          "s": 0.7,
+          "in": "drop",
+          "loop": "bob"
+        },
+        {
+          "type": "bird",
+          "x": 760,
+          "y": 1000,
+          "s": 0.6,
+          "in": "drop",
+          "loop": "bob",
+          "delay": 1.8,
+          "body": "#f5f5f4"
+        },
+        {
+          "type": "eye",
+          "x": 540,
+          "y": 650,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 3.0
+        }
+      ]
+    },
+    {
+      "text": "If your heart is heavy with wrongdoing, it is thrown to Ammit: part crocodile, part lion, part hippo. She eats it, and you vanish forever.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "dragon",
+          "x": 540,
+          "y": 1020,
+          "s": 1.1,
+          "in": "right",
+          "loop": "breathe",
+          "body": "#15803d",
+          "wing": "#a16207"
+        },
+        {
+          "type": "heart",
+          "x": 300,
+          "y": 760,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 0.3
+        }
+      ],
+      "fx": [
+        "shake",
+        "flash"
+      ],
+      "shakeAt": 5.0,
+      "flashAt": 5.0,
+      "particles": "embers"
+    },
+    {
+      "text": "But if it is as light as the feather, you walk on to paradise. Would yours pass? Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 800,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "bob",
+          "body": "#f5f5f4"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 1180,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "pulse",
+          "delay": 1.5
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomOut"
+    }
+  ]
+}

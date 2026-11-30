@@ -1,0 +1,197 @@
+{
+  "id": "005-japanese-orochi",
+  "culture": "Japanese",
+  "hook": "EIGHT HEADS. EIGHT TAILS.",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#ef4444"
+  },
+  "youtube": {
+    "title": "How a Storm God Beat an 8-Headed Serpent With Sake 🐉 #shorts #mythology",
+    "description": "Exiled from heaven, the storm god Susanoo met a family whose daughters were eaten one by one by Yamata no Orochi. He defeated it with eight vats of sake and found a legendary sword in its tail. Source: Kojiki (712 CE).\n\nAnimated with AI-assisted tools.\n\n#japanesemythology #susanoo #yamatanoorochi #kusanagi #kojiki #shorts",
+    "tags": [
+      "japanese mythology",
+      "susanoo",
+      "yamata no orochi",
+      "kusanagi",
+      "kojiki",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In Japan, there was a serpent with eight heads and eight tails, so huge it stretched over eight valleys.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 300,
+          "y": 820,
+          "s": 0.7,
+          "in": "left",
+          "loop": "sway",
+          "body": "#7f1d1d"
+        },
+        {
+          "type": "serpent",
+          "x": 620,
+          "y": 1050,
+          "s": 0.8,
+          "in": "right",
+          "loop": "sway",
+          "delay": 0.4,
+          "body": "#991b1b"
+        },
+        {
+          "type": "serpent",
+          "x": 350,
+          "y": 1250,
+          "s": 0.7,
+          "in": "left",
+          "loop": "sway",
+          "delay": 0.8,
+          "body": "#7f1d1d"
+        }
+      ],
+      "camera": "zoomOut",
+      "particles": "rain"
+    },
+    {
+      "text": "Every year it ate one daughter of an old couple. Seven were gone. Only one was left.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "god",
+          "x": 330,
+          "y": 1050,
+          "s": 0.8,
+          "in": "fade",
+          "loop": "sway",
+          "body": "#a16207"
+        },
+        {
+          "type": "god",
+          "x": 760,
+          "y": 1050,
+          "s": 0.75,
+          "in": "fade",
+          "loop": "sway",
+          "delay": 0.5,
+          "body": "#be185d",
+          "hair": "#111827",
+          "beard": false
+        }
+      ]
+    },
+    {
+      "text": "Then the storm god Susanoo arrived, kicked out of heaven for bad behavior. He made a deal: her hand in marriage, for the monster's head.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1030,
+          "s": 1.1,
+          "in": "drop",
+          "loop": "breathe",
+          "body": "#1e3a8a",
+          "hair": "#111827"
+        },
+        {
+          "type": "lightning",
+          "x": 820,
+          "y": 600,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 0.3
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "flashAt": 0.4
+    },
+    {
+      "text": "His weapon was not a sword. It was sake. Eight huge vats of strong rice wine, one for each head.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "pot",
+          "x": 270,
+          "y": 1150,
+          "s": 0.6,
+          "in": "drop",
+          "delay": 1.6
+        },
+        {
+          "type": "pot",
+          "x": 540,
+          "y": 1150,
+          "s": 0.6,
+          "in": "drop",
+          "delay": 1.9
+        },
+        {
+          "type": "pot",
+          "x": 810,
+          "y": 1150,
+          "s": 0.6,
+          "in": "drop",
+          "delay": 2.2
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "The serpent drank every drop, and fell asleep. Susanoo cut it to pieces.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe",
+          "body": "#991b1b"
+        },
+        {
+          "type": "sword",
+          "x": 760,
+          "y": 820,
+          "s": 0.9,
+          "in": "drop",
+          "loop": "shake",
+          "delay": 2.2
+        }
+      ],
+      "fx": [
+        "shake",
+        "flash"
+      ],
+      "shakeAt": 2.9,
+      "flashAt": 2.9,
+      "particles": "embers"
+    },
+    {
+      "text": "Inside one tail, his blade struck metal. A sword was hidden there: Kusanagi, now one of Japan's three imperial treasures. Follow for one legend a day.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "sword",
+          "x": 540,
+          "y": 950,
+          "s": 1.4,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomIn"
+    }
+  ]
+}

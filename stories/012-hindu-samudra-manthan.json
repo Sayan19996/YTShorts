@@ -1,0 +1,172 @@
+{
+  "id": "012-hindu-samudra-manthan",
+  "culture": "Hindu",
+  "hook": "WHY SHIVA'S THROAT IS BLUE",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#3b82f6"
+  },
+  "youtube": {
+    "title": "Why Is Lord Shiva's Throat Blue? 🔱 #shorts #mythology",
+    "description": "Gods and demons churned the cosmic ocean for the nectar of immortality, using a mountain as the churning rod and the serpent Vasuki as the rope. First came a deadly poison. Sources: Vishnu Purana, Bhagavata Purana and the Mahabharata.\n\nAnimated with AI-assisted tools.\n\n#hindumythology #shiva #samudramanthan #vishnu #neelkanth #shorts",
+    "tags": [
+      "hindu mythology",
+      "shiva",
+      "samudra manthan",
+      "vishnu",
+      "neelkanth",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Why is Shiva's throat blue? Because he swallowed a poison that could have destroyed the universe.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.1,
+          "in": "pop",
+          "loop": "breathe",
+          "body": "#1e40af",
+          "hair": "#111827",
+          "beard": false,
+          "skin": "#60a5fa",
+          "glow": true
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomIn"
+    },
+    {
+      "text": "Gods and demons agreed to work together, for once. They would churn the ocean of milk to find amrita, the nectar of immortality.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "wave",
+          "x": 540,
+          "y": 1200,
+          "s": 1.1,
+          "in": "rise",
+          "loop": "sway"
+        },
+        {
+          "type": "pot",
+          "x": 540,
+          "y": 760,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "bob",
+          "delay": 3.5,
+          "color": "#facc15"
+        }
+      ],
+      "particles": "sparkle"
+    },
+    {
+      "text": "Their churning rod was a mountain. Their rope was the giant serpent Vasuki.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 900,
+          "s": 1.0,
+          "in": "drop"
+        },
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 1180,
+          "s": 1.1,
+          "in": "left",
+          "loop": "tug",
+          "delay": 1.6,
+          "body": "#0f766e"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 0.6
+    },
+    {
+      "text": "When the mountain began to sink, Vishnu became a giant turtle and held it up on his back.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 860,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "tug"
+        },
+        {
+          "type": "turtle",
+          "x": 540,
+          "y": 1240,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "breathe",
+          "delay": 2.0
+        }
+      ],
+      "particles": "bubbles"
+    },
+    {
+      "text": "But the first thing out of the ocean was not nectar. It was halahala, a poison so deadly it began to choke all creation.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "pot",
+          "x": 540,
+          "y": 1050,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "shake",
+          "color": "#7c3aed"
+        },
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 700,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 2.5
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "flashAt": 3.0
+    },
+    {
+      "text": "Shiva drank it all. His wife Parvati held his throat so it went no further. It stayed there, turning his throat blue forever. Follow for one legend a day.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.2,
+          "in": "pop",
+          "loop": "breathe",
+          "body": "#1e40af",
+          "hair": "#111827",
+          "beard": false,
+          "skin": "#60a5fa",
+          "glow": true
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomOut"
+    }
+  ]
+}

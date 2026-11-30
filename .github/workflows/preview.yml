@@ -1,0 +1,42 @@
+name: Preview render (with voiceover)
+
+# Renders one story with narration and music on every PR push, and uploads the MP4 as an artifact.
+# Nothing is posted to YouTube.
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story id to render (default: first in stories/)"
+        required: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy
+          mkdir -p ~/.local/share/fonts
+          curl -sSL -o ~/.local/share/fonts/Bangers-Regular.ttf https://github.com/google/fonts/raw/main/ofl/bangers/Bangers-Regular.ttf
+          fc-cache -f
+      - name: Render
+        run: |
+          ID="${{ inputs.story }}"
+          [ -z "$ID" ] && ID=$(ls stories | head -1 | sed 's/.json$//')
+          python scripts/tts.py "stories/$ID.json"
+          node scripts/render.mjs "stories/$ID.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-video
+          path: out/*.mp4
+          retention-days: 14

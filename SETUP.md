@@ -1,0 +1,38 @@
+# Posting setup
+
+The workflow needs one of two posting routes. Add secrets in **GitHub > YTShorts > Settings > Secrets and variables > Actions**.
+
+## Route A: Zapier (recommended, videos can go public right away)
+
+Zapier's YouTube app is verified by Google, so its uploads are not locked to private.
+Needs a Zapier plan that includes Webhooks by Zapier.
+
+1. In Zapier, create a Zap: **Webhooks by Zapier > Catch Hook**, copy the hook URL.
+2. Action: **YouTube > Upload Video**, sign in with the channel's Google account and pick the channel.
+   Map: Video File = `video_url`, Title = `title`, Description = `description`, Tags = `tags`,
+   Privacy = `privacy`, Made for kids = No.
+3. Add the secret `ZAPIER_HOOK_URL`.
+4. In YouTube Studio, mark these uploads as altered/synthetic content if the Zap step has no field for it.
+
+## Route B: YouTube Data API directly
+
+1. Google Cloud console: create a project, enable **YouTube Data API v3**, create an OAuth client of type **Desktop app**, download the JSON.
+2. On your computer: `pip install google-auth-oauthlib && python scripts/get_refresh_token.py client_secret.json`, sign in with the channel's account.
+3. Add secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
+4. **Catch:** Google locks every upload from an unverified project to **private** until the project passes the
+   YouTube API compliance audit. Until then, use Route A or publish manually in YouTube Studio.
+   If the OAuth consent screen is left in "Testing", the refresh token expires after 7 days; set it to "In production".
+
+This route sets `containsSyntheticMedia: true` (YouTube's AI disclosure) on each upload.
+
+## Optional: endless stories
+
+Add `ANTHROPIC_API_KEY` and the workflow asks Claude for a new story whenever fewer than 6 are queued.
+Without it, the 14 stories in `stories/` last one week at 2 per day, and the run fails with a warning when the queue is empty.
+
+## Test without posting
+
+Actions > **Post mythology Short** > Run workflow, leave **dry_run** ticked. It renders the next story with voiceover and
+attaches the MP4 to a release so you can watch it, without posting.
+
+Schedule: 09:00 and 19:00 IST (`cron` in `.github/workflows/post-shorts.yml`, written in UTC).

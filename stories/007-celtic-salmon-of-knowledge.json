@@ -1,0 +1,187 @@
+{
+  "id": "007-celtic-salmon-of-knowledge",
+  "culture": "Celtic",
+  "hook": "WISDOM FROM A BURNT THUMB",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#22c55e"
+  },
+  "youtube": {
+    "title": "He Got All the World's Wisdom by Burning His Thumb 🐟 #shorts #mythology",
+    "description": "The poet Finn Éces spent seven years hunting the Salmon of Knowledge. His young apprentice Fionn mac Cumhaill got its wisdom instead, by accident. Source: Macgnímartha Finn (The Boyhood Deeds of Fionn), Irish Fenian Cycle.\n\nAnimated with AI-assisted tools.\n\n#irishmythology #celticmythology #fionnmaccumhaill #salmonofknowledge #ireland #shorts",
+    "tags": [
+      "irish mythology",
+      "celtic mythology",
+      "fionn mac cumhaill",
+      "salmon of knowledge",
+      "ireland",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In Irish legend, one boy gained all the wisdom in the world... by burning his thumb.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "fish",
+          "x": 540,
+          "y": 900,
+          "s": 1.2,
+          "in": "pop",
+          "loop": "bob",
+          "body": "#f472b6"
+        },
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 1230,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "shake",
+          "delay": 2.4
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "A salmon lived in the River Boyne. It had eaten nine hazelnuts of wisdom, and whoever ate it first would know everything.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "fish",
+          "x": 540,
+          "y": 1100,
+          "s": 1.0,
+          "in": "left",
+          "loop": "bob",
+          "body": "#f472b6"
+        },
+        {
+          "type": "tree",
+          "x": 540,
+          "y": 700,
+          "s": 0.7,
+          "in": "fade",
+          "loop": "sway",
+          "delay": 0.8
+        }
+      ],
+      "particles": "bubbles"
+    },
+    {
+      "text": "An old poet hunted it for seven long years. At last, he caught it.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "god",
+          "x": 400,
+          "y": 1050,
+          "s": 0.9,
+          "in": "left",
+          "loop": "sway",
+          "body": "#4d7c0f"
+        },
+        {
+          "type": "fish",
+          "x": 760,
+          "y": 1180,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 3.0,
+          "body": "#f472b6"
+        }
+      ]
+    },
+    {
+      "text": "He gave it to his young apprentice, Fionn, to cook. With one strict rule: do not eat a single bite.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1180,
+          "s": 0.8,
+          "in": "grow",
+          "loop": "pulse"
+        },
+        {
+          "type": "god",
+          "x": 300,
+          "y": 1050,
+          "s": 0.7,
+          "in": "left",
+          "loop": "bob",
+          "delay": 0.6,
+          "body": "#15803d",
+          "hair": "#f59e0b",
+          "beard": false
+        },
+        {
+          "type": "fish",
+          "x": 540,
+          "y": 950,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "sway",
+          "delay": 1.2,
+          "body": "#f472b6"
+        }
+      ],
+      "particles": "embers"
+    },
+    {
+      "text": "A blister rose on the fish's skin. Fionn pressed it down, burned his thumb, and stuck it in his mouth.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "shake"
+        },
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1250,
+          "s": 0.6,
+          "in": "fade",
+          "loop": "pulse"
+        }
+      ],
+      "fx": [
+        "shake",
+        "flash"
+      ],
+      "shakeAt": 2.8,
+      "flashAt": 2.8,
+      "particles": "embers"
+    },
+    {
+      "text": "The wisdom went to him instead. For the rest of his life, Fionn only had to bite his thumb to know the answer. Follow for one legend a day.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.1,
+          "in": "pop",
+          "loop": "breathe",
+          "body": "#15803d",
+          "hair": "#f59e0b",
+          "beard": false,
+          "glow": true
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomOut"
+    }
+  ]
+}

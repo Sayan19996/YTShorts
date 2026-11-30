@@ -1,0 +1,201 @@
+{
+  "id": "009-mesopotamian-gilgamesh-plant",
+  "culture": "Mesopotamian",
+  "hook": "A SNAKE STOLE IMMORTALITY",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#a78bfa"
+  },
+  "youtube": {
+    "title": "A Snake Stole the Secret of Eternal Life 🐍 #shorts #mythology",
+    "description": "After crossing the waters of death, Gilgamesh found a plant that restores youth, only to lose it to a snake while he bathed. Source: The Epic of Gilgamesh, Tablet XI (Standard Babylonian version).\n\nAnimated with AI-assisted tools.\n\n#mesopotamianmythology #gilgamesh #sumerian #babylon #epicofgilgamesh #shorts",
+    "tags": [
+      "mesopotamian mythology",
+      "gilgamesh",
+      "sumerian",
+      "babylon",
+      "epic of gilgamesh",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "One of the oldest stories ever written explains why snakes shed their skin. Because one of them stole eternal life.",
+      "bg": "desert",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 1050,
+          "s": 1.1,
+          "in": "left",
+          "loop": "sway",
+          "body": "#a16207"
+        },
+        {
+          "type": "scroll",
+          "x": 540,
+          "y": 650,
+          "s": 0.6,
+          "in": "drop",
+          "delay": 2.0,
+          "label": "XI"
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "Gilgamesh, king of Uruk, lost his best friend Enkidu, and became terrified of dying.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.1,
+          "in": "fade",
+          "loop": "sway",
+          "body": "#6d28d9",
+          "crown": true,
+          "hair": "#111827"
+        },
+        {
+          "type": "skull",
+          "x": 820,
+          "y": 650,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 2.5
+        }
+      ],
+      "particles": "rain"
+    },
+    {
+      "text": "He crossed the waters of death to find the one man the gods made immortal.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "ship",
+          "x": 540,
+          "y": 1150,
+          "s": 1.0,
+          "in": "left",
+          "loop": "bob"
+        },
+        {
+          "type": "skull",
+          "x": 220,
+          "y": 600,
+          "s": 0.4,
+          "in": "fade",
+          "loop": "bob",
+          "delay": 1.5
+        },
+        {
+          "type": "skull",
+          "x": 860,
+          "y": 650,
+          "s": 0.4,
+          "in": "fade",
+          "loop": "bob",
+          "delay": 2.0
+        }
+      ],
+      "particles": "bubbles",
+      "camera": "panRight"
+    },
+    {
+      "text": "He was told of a thorny plant at the bottom of the sea, that could make an old man young again. Gilgamesh dove down and grabbed it.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "tree",
+          "x": 540,
+          "y": 1080,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "sway",
+          "body": "#0f766e"
+        },
+        {
+          "type": "god",
+          "x": 760,
+          "y": 820,
+          "s": 0.6,
+          "in": "drop",
+          "loop": "bob",
+          "delay": 4.5,
+          "body": "#6d28d9",
+          "crown": true,
+          "hair": "#111827"
+        }
+      ],
+      "particles": "bubbles"
+    },
+    {
+      "text": "On the way home, he stopped to bathe in a cool pool. While he swam, a snake smelled the plant... and ate it.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "wave",
+          "x": 360,
+          "y": 1200,
+          "s": 0.8,
+          "in": "fade"
+        },
+        {
+          "type": "serpent",
+          "x": 720,
+          "y": 1150,
+          "s": 0.8,
+          "in": "right",
+          "loop": "sway",
+          "delay": 2.5,
+          "body": "#a16207"
+        },
+        {
+          "type": "tree",
+          "x": 760,
+          "y": 850,
+          "s": 0.4,
+          "in": "pop",
+          "delay": 3.0,
+          "body": "#0f766e"
+        }
+      ]
+    },
+    {
+      "text": "It shed its skin and slithered away, young again. Gilgamesh sat down and wept. Follow for one legend a day.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "sway",
+          "body": "#ca8a04"
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1250,
+          "s": 0.5,
+          "in": "fade",
+          "loop": "sway",
+          "delay": 2.0,
+          "body": "#6d28d9",
+          "crown": true,
+          "hair": "#111827"
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomOut"
+    }
+  ]
+}

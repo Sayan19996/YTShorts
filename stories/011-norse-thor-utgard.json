@@ -1,0 +1,188 @@
+{
+  "id": "011-norse-thor-utgard",
+  "culture": "Norse",
+  "hook": "THOR VS. THE OCEAN",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#38bdf8"
+  },
+  "youtube": {
+    "title": "Thor Lost 3 Contests. Then He Learned the Truth ⚡ #shorts #mythology",
+    "description": "Visiting the giant king Utgarda-Loki, Thor failed a drinking contest, a weightlifting test and a wrestling match, until the giant revealed what he had really been fighting. Source: Prose Edda, Gylfaginning.\n\nAnimated with AI-assisted tools.\n\n#norsemythology #thor #utgardaloki #jormungandr #giants #shorts",
+    "tags": [
+      "norse mythology",
+      "thor",
+      "utgarda loki",
+      "jormungandr",
+      "giants",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Thor, god of thunder, once lost three contests in a row. Then he found out who he had really been fighting.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.1,
+          "in": "pop",
+          "loop": "breathe",
+          "body": "#b91c1c",
+          "hair": "#ea580c"
+        },
+        {
+          "type": "hammer",
+          "x": 820,
+          "y": 800,
+          "s": 0.6,
+          "in": "drop",
+          "loop": "sway",
+          "delay": 1.0
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "flashAt": 1.2
+    },
+    {
+      "text": "At the giant king's hall, Thor had to empty a drinking horn. Three huge gulps. The level barely dropped.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 800,
+          "s": 0.8,
+          "in": "fade"
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1150,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 1.0,
+          "body": "#b91c1c",
+          "hair": "#ea580c"
+        }
+      ],
+      "particles": "embers"
+    },
+    {
+      "text": "Next, lift the king's grey cat. Thor heaved with all his strength. It raised just one paw.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "cat",
+          "x": 540,
+          "y": 1000,
+          "s": 1.4,
+          "in": "pop",
+          "loop": "breathe",
+          "body": "#9ca3af"
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1300,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "tug",
+          "delay": 1.0,
+          "body": "#b91c1c",
+          "hair": "#ea580c"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 2.5
+    },
+    {
+      "text": "Last, wrestle the king's old nurse. She brought the mighty Thor down onto one knee.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 360,
+          "y": 1050,
+          "s": 0.9,
+          "in": "left",
+          "loop": "tug",
+          "body": "#57534e",
+          "hair": "#e5e7eb",
+          "beard": false
+        },
+        {
+          "type": "god",
+          "x": 720,
+          "y": 1100,
+          "s": 0.9,
+          "in": "right",
+          "loop": "tug",
+          "delay": 0.4,
+          "body": "#b91c1c",
+          "hair": "#ea580c"
+        }
+      ]
+    },
+    {
+      "text": "Next morning, the giant confessed. It was all an illusion. The horn was connected to the sea, and Thor drank so much, he created the tides.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "wave",
+          "x": 540,
+          "y": 1100,
+          "s": 1.2,
+          "in": "rise",
+          "loop": "sway"
+        },
+        {
+          "type": "moon",
+          "x": 800,
+          "y": 580,
+          "s": 0.6,
+          "in": "fade",
+          "delay": 1.5
+        }
+      ],
+      "particles": "bubbles",
+      "camera": "zoomIn"
+    },
+    {
+      "text": "The cat was the World Serpent, wrapped around the Earth. And the old woman was Old Age, who beats everyone in the end. Follow for one legend a day.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 900,
+          "s": 1.2,
+          "in": "grow",
+          "loop": "sway",
+          "body": "#15803d"
+        },
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 1250,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 4.0
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomOut"
+    }
+  ]
+}
