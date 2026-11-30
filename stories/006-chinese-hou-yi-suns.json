@@ -1,0 +1,219 @@
+{
+  "id": "006-chinese-hou-yi-suns",
+  "culture": "Chinese",
+  "hook": "THE SKY ONCE HAD 10 SUNS",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#facc15"
+  },
+  "youtube": {
+    "title": "The Archer Who Shot Down 9 Suns ☀️ #shorts #mythology",
+    "description": "Ten sun-birds, sons of the god Di Jun, once rose all at once and scorched the earth. The archer Hou Yi shot down nine of them. Source: Huainanzi (2nd century BCE) and later tradition.\n\nAnimated with AI-assisted tools.\n\n#chinesemythology #houyi #tensuns #change #archer #shorts",
+    "tags": [
+      "chinese mythology",
+      "hou yi",
+      "ten suns",
+      "chang e",
+      "archer",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Long ago in China, the sky had ten suns. And one man shot nine of them down.",
+      "bg": "desert",
+      "props": [
+        {
+          "type": "sun",
+          "x": 220,
+          "y": 520,
+          "s": 0.4,
+          "in": "pop",
+          "loop": "pulse"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 460,
+          "s": 0.45,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.3
+        },
+        {
+          "type": "sun",
+          "x": 860,
+          "y": 520,
+          "s": 0.4,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.6
+        },
+        {
+          "type": "sun",
+          "x": 380,
+          "y": 760,
+          "s": 0.35,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.9
+        },
+        {
+          "type": "sun",
+          "x": 700,
+          "y": 760,
+          "s": 0.35,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 1.2
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "The suns were ten brothers, sun-birds who were meant to take turns crossing the sky, one per day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 800,
+          "s": 1.0,
+          "in": "left",
+          "loop": "bob",
+          "body": "#f97316"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 1150,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "spin",
+          "delay": 1.0
+        }
+      ]
+    },
+    {
+      "text": "But one morning, all ten rose at once. Rivers boiled. Crops burned. People were dying.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "fire",
+          "x": 300,
+          "y": 1150,
+          "s": 0.8,
+          "in": "grow",
+          "loop": "pulse"
+        },
+        {
+          "type": "fire",
+          "x": 760,
+          "y": 1150,
+          "s": 0.9,
+          "in": "grow",
+          "loop": "pulse",
+          "delay": 0.5
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 600,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "spin"
+        }
+      ],
+      "particles": "embers",
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 1.5
+    },
+    {
+      "text": "The great archer Hou Yi raised his bow. Arrow after arrow, sun after sun fell from the sky as a burning bird.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "god",
+          "x": 330,
+          "y": 1080,
+          "s": 1.0,
+          "in": "left",
+          "loop": "breathe",
+          "body": "#b91c1c",
+          "hair": "#111827"
+        },
+        {
+          "type": "bird",
+          "x": 760,
+          "y": 650,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 2.0,
+          "body": "#f97316"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "flashAt": 2.8,
+      "particles": "embers"
+    },
+    {
+      "text": "He stopped at nine. One sun had to stay, or the world would freeze.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 700,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "pulse"
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1150,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "bob",
+          "delay": 0.8,
+          "body": "#b91c1c",
+          "hair": "#111827"
+        }
+      ]
+    },
+    {
+      "text": "But the suns' father was a god. As punishment, Hou Yi lost his place in heaven, and lived the rest of his life as a mortal. Follow for one legend a day.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "moon",
+          "x": 760,
+          "y": 560,
+          "s": 0.7,
+          "in": "fade"
+        },
+        {
+          "type": "god",
+          "x": 400,
+          "y": 1080,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "sway",
+          "delay": 0.6,
+          "body": "#b91c1c",
+          "hair": "#111827"
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomOut"
+    }
+  ]
+}

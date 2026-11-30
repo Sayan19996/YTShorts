@@ -1,0 +1,172 @@
+{
+  "id": "008-aztec-fifth-sun",
+  "culture": "Aztec",
+  "hook": "A GOD JUMPED INTO FIRE",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#14b8a6"
+  },
+  "youtube": {
+    "title": "Why the Aztecs Saw a Rabbit in the Moon 🐇 #shorts #mythology",
+    "description": "To create the Fifth Sun at Teotihuacan, the humble god Nanahuatzin leapt into a sacred fire, while the proud Tecciztecatl hesitated and became the moon. Source: Florentine Codex, Book 7 (Bernardino de Sahagún).\n\nAnimated with AI-assisted tools.\n\n#aztecmythology #fifthsun #nanahuatzin #teotihuacan #mexica #shorts",
+    "tags": [
+      "aztec mythology",
+      "fifth sun",
+      "nanahuatzin",
+      "teotihuacan",
+      "mexica",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The Aztecs believed the sun only exists because a god threw himself into a fire.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1050,
+          "s": 1.2,
+          "in": "grow",
+          "loop": "pulse"
+        }
+      ],
+      "particles": "embers",
+      "camera": "zoomIn"
+    },
+    {
+      "text": "The world was dark. The gods gathered at Teotihuacan and built a great fire. One of them had to jump in and become the new sun.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 820,
+          "s": 0.9,
+          "in": "fade"
+        },
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1200,
+          "s": 0.8,
+          "in": "grow",
+          "loop": "pulse",
+          "delay": 1.2
+        }
+      ],
+      "particles": "embers"
+    },
+    {
+      "text": "The proud, rich god Tecciztecatl volunteered. But at the edge of the flames, he froze. Four times.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1040,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "shake",
+          "body": "#eab308",
+          "crown": true
+        },
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1280,
+          "s": 0.6,
+          "in": "fade",
+          "loop": "pulse"
+        }
+      ],
+      "particles": "embers"
+    },
+    {
+      "text": "Then the poor, sick god Nanahuatzin closed his eyes and jumped. He rose into the sky as the blazing sun.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1150,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake",
+          "body": "#78716c",
+          "hair": "#57534e"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 560,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "spin",
+          "delay": 3.0
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "flashAt": 3.2,
+      "shakeAt": 3.2,
+      "particles": "embers"
+    },
+    {
+      "text": "Ashamed, Tecciztecatl jumped after him, and became a second sun, just as bright.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 330,
+          "y": 650,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse"
+        },
+        {
+          "type": "sun",
+          "x": 750,
+          "y": 650,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 1.8,
+          "color": "#e5e7eb"
+        }
+      ]
+    },
+    {
+      "text": "The gods were annoyed. One threw a rabbit at his face, dimming his light. He became the moon, and the Aztecs saw that rabbit in it every night. Follow for one legend a day.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "moon",
+          "x": 540,
+          "y": 760,
+          "s": 1.2,
+          "in": "fade",
+          "loop": "breathe"
+        },
+        {
+          "type": "cat",
+          "x": 540,
+          "y": 1200,
+          "s": 0.6,
+          "in": "left",
+          "loop": "bob",
+          "delay": 1.2,
+          "body": "#e5e7eb"
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomOut"
+    }
+  ]
+}

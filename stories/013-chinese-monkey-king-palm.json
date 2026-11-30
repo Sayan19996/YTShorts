@@ -1,0 +1,184 @@
+{
+  "id": "013-chinese-monkey-king-palm",
+  "culture": "Chinese",
+  "hook": "HE FLEW TO THE END OF THE WORLD",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#f59e0b"
+  },
+  "youtube": {
+    "title": "The Monkey King Flew to the End of the World. He Never Left a Hand 🐒 #shorts #mythology",
+    "description": "Sun Wukong, the Monkey King, bet the Buddha he could leap out of his palm. He somersaulted to five great pillars at the edge of the world. Source: Journey to the West, Chapter 7 (Wu Cheng'en, 16th century).\n\nAnimated with AI-assisted tools.\n\n#chinesemythology #sunwukong #monkeyking #journeytothewest #buddha #shorts",
+    "tags": [
+      "chinese mythology",
+      "sun wukong",
+      "monkey king",
+      "journey to the west",
+      "buddha",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The Monkey King once flew to the end of the universe. And he never left a man's hand.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "monkey",
+          "x": 540,
+          "y": 800,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "spin",
+          "crown": true
+        },
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 1200,
+          "s": 1.0,
+          "in": "rise",
+          "delay": 2.0,
+          "skin": "#facc15"
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomIn"
+    },
+    {
+      "text": "Sun Wukong had wrecked heaven. He ate the peaches of immortality, and no god could stop him.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 900,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "shake"
+        },
+        {
+          "type": "monkey",
+          "x": 540,
+          "y": 1200,
+          "s": 0.7,
+          "in": "drop",
+          "loop": "bob",
+          "delay": 1.0,
+          "crown": true
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 1.2
+    },
+    {
+      "text": "Then the Buddha offered a bet. If you can leap out of my palm, heaven is yours.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1000,
+          "s": 1.1,
+          "in": "fade",
+          "loop": "breathe",
+          "body": "#f59e0b",
+          "hair": "#111827",
+          "beard": false,
+          "glow": true
+        },
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 1250,
+          "s": 0.7,
+          "in": "rise",
+          "delay": 2.0,
+          "skin": "#facc15"
+        }
+      ],
+      "particles": "sparkle"
+    },
+    {
+      "text": "The monkey laughed. One somersault could carry him over a hundred thousand miles. He leapt and flew, to five giant pillars at the end of the world.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "monkey",
+          "x": 300,
+          "y": 800,
+          "s": 0.6,
+          "in": "left",
+          "loop": "spin"
+        },
+        {
+          "type": "mountain",
+          "x": 760,
+          "y": 1150,
+          "s": 0.8,
+          "in": "pop",
+          "delay": 4.0,
+          "body": "#d6d3d1"
+        }
+      ],
+      "particles": "stars",
+      "camera": "panRight"
+    },
+    {
+      "text": "To prove he was there, he wrote his name on a pillar. And then, being a monkey, he peed on it.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "scroll",
+          "x": 540,
+          "y": 900,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "bob",
+          "label": "WUKONG"
+        },
+        {
+          "type": "monkey",
+          "x": 760,
+          "y": 1200,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "bob",
+          "delay": 3.5
+        }
+      ],
+      "particles": "stars"
+    },
+    {
+      "text": "He flew back to claim his prize. The Buddha opened his hand. On his finger was the monkey's name, still wet. Follow for one legend a day.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 1000,
+          "s": 1.4,
+          "in": "rise",
+          "loop": "breathe",
+          "skin": "#facc15"
+        },
+        {
+          "type": "scroll",
+          "x": 600,
+          "y": 700,
+          "s": 0.5,
+          "in": "pop",
+          "delay": 4.0,
+          "label": "WUKONG"
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomIn"
+    }
+  ]
+}

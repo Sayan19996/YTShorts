@@ -1,0 +1,193 @@
+{
+  "id": "004-hindu-hanuman-sun",
+  "culture": "Hindu",
+  "hook": "THE BABY WHO ATE THE SUN",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#fb923c"
+  },
+  "youtube": {
+    "title": "Baby Hanuman Tried to Eat the Sun 🌞 #shorts #mythology",
+    "description": "As a baby, Hanuman mistook the rising sun for a ripe fruit and leapt into the sky to eat it. Indra's thunderbolt struck his jaw, giving him his name. Source: Valmiki Ramayana, Kishkindha Kanda.\n\nAnimated with AI-assisted tools.\n\n#hindumythology #hanuman #indra #surya #ramayana #shorts",
+    "tags": [
+      "hindu mythology",
+      "hanuman",
+      "indra",
+      "surya",
+      "ramayana",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A baby once tried to eat the sun. And it almost worked.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 650,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "pulse"
+        },
+        {
+          "type": "monkey",
+          "x": 540,
+          "y": 1150,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "bob",
+          "delay": 1.0
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "He was Hanuman, son of the wind god Vayu. One morning he woke up hungry, saw the glowing red sun, and thought it was a ripe mango.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "monkey",
+          "x": 360,
+          "y": 1150,
+          "s": 0.9,
+          "in": "left",
+          "loop": "bob"
+        },
+        {
+          "type": "sun",
+          "x": 760,
+          "y": 620,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 3.5,
+          "color": "#ef4444"
+        }
+      ],
+      "particles": "sparkle"
+    },
+    {
+      "text": "So he leapt. Thousands of miles into the sky, mouth wide open.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "monkey",
+          "x": 540,
+          "y": 1000,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "spin"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 480,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.5
+        }
+      ],
+      "particles": "stars",
+      "camera": "zoomOut"
+    },
+    {
+      "text": "The gods panicked. Indra, king of heaven, hurled his thunderbolt and struck the child on the jaw.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 760,
+          "y": 820,
+          "s": 0.9,
+          "in": "right",
+          "loop": "sway",
+          "body": "#1e3a8a",
+          "crown": true
+        },
+        {
+          "type": "lightning",
+          "x": 440,
+          "y": 950,
+          "s": 1.0,
+          "in": "drop",
+          "loop": "shake",
+          "delay": 2.6
+        },
+        {
+          "type": "monkey",
+          "x": 300,
+          "y": 1180,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 3.2
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "flashAt": 3.4,
+      "shakeAt": 3.4,
+      "particles": "rain"
+    },
+    {
+      "text": "Furious, the wind god stopped all air in the world, until the gods healed his son and blessed him with mighty powers.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1030,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe",
+          "body": "#94a3b8",
+          "hair": "#e5e7eb",
+          "glow": true
+        },
+        {
+          "type": "monkey",
+          "x": 760,
+          "y": 1180,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "bob",
+          "delay": 3.5
+        }
+      ]
+    },
+    {
+      "text": "His jaw stayed marked forever. In Sanskrit, jaw is hanu. That's how Hanuman got his name. Follow for one legend a day.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "monkey",
+          "x": 540,
+          "y": 980,
+          "s": 1.3,
+          "in": "pop",
+          "loop": "breathe",
+          "crown": true
+        },
+        {
+          "type": "scroll",
+          "x": 540,
+          "y": 1300,
+          "s": 0.6,
+          "in": "rise",
+          "delay": 2.0,
+          "label": "HANU"
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomIn"
+    }
+  ]
+}

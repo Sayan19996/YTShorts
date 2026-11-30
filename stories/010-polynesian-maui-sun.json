@@ -1,0 +1,198 @@
+{
+  "id": "010-polynesian-maui-sun",
+  "culture": "Polynesian",
+  "hook": "HE LASSOED THE SUN",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#06b6d4"
+  },
+  "youtube": {
+    "title": "The Demigod Who Lassoed the Sun to Make Days Longer 🌺 #shorts #mythology",
+    "description": "Days were once too short for anything to get done, so the demigod Maui and his brothers snared the sun with ropes and beat it until it agreed to cross the sky slowly. Told across Polynesia, including Hawaiian (Haleakalā) and Māori traditions.\n\nAnimated with AI-assisted tools.\n\n#polynesianmythology #maui #hawaii #maori #haleakala #shorts",
+    "tags": [
+      "polynesian mythology",
+      "maui",
+      "hawaii",
+      "maori",
+      "haleakala",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In Polynesian legend, the day is long because one demigod tied up the sun.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 760,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "pulse"
+        },
+        {
+          "type": "rope",
+          "x": 540,
+          "y": 1200,
+          "s": 1.0,
+          "in": "left",
+          "loop": "tug",
+          "delay": 2.0
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "Back then, the sun raced across the sky. Days were so short, Maui's mother could never dry her cloth before night fell.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 300,
+          "y": 620,
+          "s": 0.6,
+          "in": "left",
+          "loop": "drift",
+          "vx": 180
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1080,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "sway",
+          "delay": 1.5,
+          "body": "#c2410c",
+          "hair": "#111827",
+          "beard": false
+        }
+      ]
+    },
+    {
+      "text": "So Maui made ropes, some say from his sister's hair, and climbed the great mountain where the sun rose.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 1050,
+          "s": 1.3,
+          "in": "fade"
+        },
+        {
+          "type": "rope",
+          "x": 540,
+          "y": 700,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "sway",
+          "delay": 1.5
+        },
+        {
+          "type": "god",
+          "x": 760,
+          "y": 1230,
+          "s": 0.5,
+          "in": "left",
+          "loop": "bob",
+          "delay": 3.0,
+          "body": "#0e7490",
+          "hair": "#111827"
+        }
+      ],
+      "particles": "stars"
+    },
+    {
+      "text": "At dawn, the first rays crept over the edge. Maui threw his lasso and caught them, one by one.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 600,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "shake"
+        },
+        {
+          "type": "rope",
+          "x": 540,
+          "y": 950,
+          "s": 1.0,
+          "in": "left",
+          "loop": "tug",
+          "delay": 2.0
+        },
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1200,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "tug",
+          "delay": 2.5,
+          "body": "#0e7490",
+          "hair": "#111827"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 3.4
+    },
+    {
+      "text": "The sun begged to be freed. Maui made a deal: go slowly for half of the year.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "sun",
+          "x": 380,
+          "y": 760,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        },
+        {
+          "type": "god",
+          "x": 760,
+          "y": 1100,
+          "s": 0.9,
+          "in": "right",
+          "loop": "breathe",
+          "delay": 0.5,
+          "body": "#0e7490",
+          "hair": "#111827"
+        }
+      ]
+    },
+    {
+      "text": "That's why summer days are long. The Hawaiians named that mountain Haleakalā: the house of the sun. Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 1080,
+          "s": 1.4,
+          "in": "fade"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 650,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "pulse",
+          "delay": 0.6
+        }
+      ],
+      "particles": "sparkle",
+      "camera": "zoomOut"
+    }
+  ]
+}

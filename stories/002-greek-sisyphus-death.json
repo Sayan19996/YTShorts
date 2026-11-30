@@ -1,0 +1,193 @@
+{
+  "id": "002-greek-sisyphus-death",
+  "culture": "Greek",
+  "hook": "THE MAN WHO CHAINED DEATH",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#60a5fa"
+  },
+  "youtube": {
+    "title": "This King Chained Up Death Itself 💀 #shorts #mythology",
+    "description": "Sisyphus, king of Corinth, was so cunning he trapped Thanatos, the god of death, and for a while no one on Earth could die. His cleverness earned him the most famous punishment in Greek myth. Sources: Homer's Odyssey (Book 11) and Pherecydes, via later mythographers.\n\nAnimated with AI-assisted tools.\n\n#greekmythology #sisyphus #thanatos #hades #ares #shorts",
+    "tags": [
+      "greek mythology",
+      "sisyphus",
+      "thanatos",
+      "hades",
+      "ares",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "For a few days in Greek myth... nobody on Earth could die. Because one king had chained up Death.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 900,
+          "s": 1.3,
+          "in": "pop",
+          "loop": "pulse"
+        },
+        {
+          "type": "chain",
+          "x": 540,
+          "y": 1220,
+          "s": 1.3,
+          "in": "left",
+          "loop": "shake",
+          "delay": 2.5
+        }
+      ],
+      "camera": "zoomIn"
+    },
+    {
+      "text": "King Sisyphus of Corinth was the cleverest liar alive. When Thanatos, the god of death, came for him, Sisyphus asked to see how the chains worked.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 300,
+          "y": 1050,
+          "s": 0.9,
+          "in": "left",
+          "loop": "sway",
+          "body": "#1d4ed8",
+          "crown": true
+        },
+        {
+          "type": "god",
+          "x": 800,
+          "y": 1000,
+          "s": 1.0,
+          "in": "right",
+          "loop": "breathe",
+          "delay": 1.2,
+          "body": "#111827",
+          "hair": "#374151",
+          "beard": false
+        }
+      ],
+      "camera": "panRight"
+    },
+    {
+      "text": "Then he locked Death inside them.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "chain",
+          "x": 540,
+          "y": 1100,
+          "s": 1.5,
+          "in": "drop",
+          "loop": "shake"
+        },
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 820,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "shake",
+          "delay": 0.3
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "shakeAt": 0.9
+    },
+    {
+      "text": "Soldiers stopped dying in battle. The war god Ares was so furious, he freed Death himself.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "sword",
+          "x": 300,
+          "y": 900,
+          "s": 1.0,
+          "in": "drop",
+          "loop": "sway"
+        },
+        {
+          "type": "god",
+          "x": 700,
+          "y": 1050,
+          "s": 1.0,
+          "in": "right",
+          "loop": "shake",
+          "delay": 0.8,
+          "body": "#b91c1c",
+          "helmet": true
+        }
+      ],
+      "particles": "embers",
+      "fx": [
+        "flash"
+      ],
+      "flashAt": 3.5
+    },
+    {
+      "text": "So Sisyphus tricked the underworld too, escaped, and lived to old age.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 1050,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "bob",
+          "body": "#1d4ed8",
+          "crown": true
+        },
+        {
+          "type": "sun",
+          "x": 820,
+          "y": 520,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ]
+    },
+    {
+      "text": "His punishment? Push a giant boulder up a hill forever. Every time it nears the top... it rolls back down. Follow for one legend a day.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 1080,
+          "s": 1.4,
+          "in": "fade"
+        },
+        {
+          "type": "boulder",
+          "x": 480,
+          "y": 860,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "spin",
+          "delay": 0.6
+        },
+        {
+          "type": "god",
+          "x": 640,
+          "y": 1000,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "tug",
+          "delay": 0.9,
+          "body": "#1d4ed8"
+        }
+      ],
+      "camera": "zoomOut"
+    }
+  ]
+}
