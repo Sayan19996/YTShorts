@@ -35,7 +35,7 @@ jobs:
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q edge-tts requests anthropic pydantic
+          pip install -q edge-tts requests anthropic pydantic numpy
           mkdir -p ~/.local/share/fonts
           curl -sSL -o ~/.local/share/fonts/Bangers-Regular.ttf https://github.com/google/fonts/raw/main/ofl/bangers/Bangers-Regular.ttf
           fc-cache -f

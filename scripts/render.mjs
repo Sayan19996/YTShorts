@@ -55,8 +55,17 @@ const root = { Norse: 55, Greek: 58.27, Egyptian: 61.74, Hindu: 65.41, Japanese:
 const hits = info.scenes.map(s => `0.55*sin(2*PI*45*(t-${s.start.toFixed(2)}))*exp(-5*(t-${s.start.toFixed(2)}))*gte(t,${s.start.toFixed(2)})`).join('+');
 const drone = `0.05*sin(2*PI*${root}*t)+0.035*sin(2*PI*${root * 1.189}*t)+0.03*sin(2*PI*${root * 1.498}*t)*(0.6+0.4*sin(2*PI*0.2*t))+0.02*sin(2*PI*${root * 2}*t)*(0.5+0.5*sin(2*PI*0.13*t))`;
 const music = path.join(BUILD, 'music.wav');
-execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `aevalsrc='${drone}+${hits}':s=44100:d=${T}`,
-  '-af', `lowpass=f=1400,afade=t=in:d=1,afade=t=out:st=${(info.total - 1.2).toFixed(2)}:d=1.2,volume=1.6`, music]);
+const timingFile = path.join(BUILD, 'timing.json');
+fs.writeFileSync(timingFile, JSON.stringify(info));
+try {
+  // fresh per-story score (scripts/music.py, needs numpy)
+  const py = process.env.PYTHON || 'python3';
+  console.log(execFileSync(py, [path.join(ROOT, 'scripts', 'music.py'), storyPath, timingFile, music]).toString().trim());
+} catch (e) {
+  console.warn('music.py failed, using fallback drone:', e.message.split('\n')[0]);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `aevalsrc='${drone}+${hits}':s=44100:d=${T}`,
+    '-af', `lowpass=f=1400,afade=t=in:d=1,afade=t=out:st=${(info.total - 1.2).toFixed(2)}:d=1.2,volume=1.6`, music]);
+}
 
 // 4. mix narration at scene starts
 const out = path.join(OUT, `${story.id}.mp4`);
@@ -65,7 +74,7 @@ let filter = '';
 if (hasVO) {
   vo.forEach(f => inputs.push('-i', f));
   const parts = info.scenes.map((s, i) => { const ms = Math.round((s.start + 0.1) * 1000); filter += `[${i + 2}:a]aresample=44100,adelay=${ms}|${ms},apad[v${i}];`; return `[v${i}]`; });
-  filter += `${parts.join('')}amix=inputs=${parts.length}:normalize=0[vo];[1:a]volume=0.55[m];[vo][m]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]`;
+  filter += `${parts.join('')}amix=inputs=${parts.length}:normalize=0[vo];[1:a]volume=0.32[m];[vo][m]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]`;
 } else filter = '[1:a]volume=1.0[a]';
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', filter, '-map', '0:v', '-map', '[a]',
   '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', T, '-movflags', '+faststart', out]);
