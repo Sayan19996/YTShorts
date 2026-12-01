@@ -57,7 +57,8 @@
         }
       ],
       "camera": "zoomOut",
-      "particles": "rain"
+      "particles": "rain",
+      "image": "gigantic eight-headed serpent with glowing red eyes coiled across misty Japanese valleys and mountains"
     },
     {
       "text": "Every year it ate one daughter of an old couple. Seven were gone. Only one was left.",
@@ -84,7 +85,8 @@
           "hair": "#111827",
           "beard": false
         }
-      ]
+      ],
+      "image": "elderly Japanese couple and their young daughter in a kimono weeping in a simple wooden house at night"
     },
     {
       "text": "Then the storm god Susanoo arrived, kicked out of heaven for bad behavior. He made a deal: her hand in marriage, for the monster's head.",
@@ -113,7 +115,8 @@
       "fx": [
         "flash"
       ],
-      "flashAt": 0.4
+      "flashAt": 0.4,
+      "image": "Japanese storm god with wild black hair and blue armor arriving in a storm, lightning behind him"
     },
     {
       "text": "His weapon was not a sword. It was sake. Eight huge vats of strong rice wine, one for each head.",
@@ -144,7 +147,8 @@
           "delay": 2.2
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "eight huge wooden barrels of sake lined up in front of a wooden fence, lanterns, night"
     },
     {
       "text": "The serpent drank every drop, and fell asleep. Susanoo cut it to pieces.",
@@ -175,7 +179,8 @@
       ],
       "shakeAt": 2.9,
       "flashAt": 2.9,
-      "particles": "embers"
+      "particles": "embers",
+      "image": "the storm god slashing the sleeping eight-headed serpent with his sword, blood-red sky"
     },
     {
       "text": "Inside one tail, his blade struck metal. A sword was hidden there: Kusanagi, now one of Japan's three imperial treasures. Follow for one legend a day.",
@@ -191,7 +196,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "a gleaming legendary Japanese sword emerging from the serpent's tail, golden light"
     }
-  ]
+  ],
+  "characters": "Susanoo: Japanese storm god with wild black hair, beard, blue armor and a long sword. Orochi: gigantic serpent with eight heads and glowing red eyes."
 }

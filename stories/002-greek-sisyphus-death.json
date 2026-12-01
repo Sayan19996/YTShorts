@@ -44,7 +44,8 @@
           "delay": 2.5
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "pale winged god of death in black robes bound in heavy iron chains inside a stone chamber, torchlight"
     },
     {
       "text": "King Sisyphus of Corinth was the cleverest liar alive. When Thanatos, the god of death, came for him, Sisyphus asked to see how the chains worked.",
@@ -73,7 +74,8 @@
           "beard": false
         }
       ],
-      "camera": "panRight"
+      "camera": "panRight",
+      "image": "cunning Greek king with golden crown and blue robe smiling slyly at a pale winged god of death holding iron shackles, marble palace hall"
     },
     {
       "text": "Then he locked Death inside them.",
@@ -100,7 +102,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 0.9
+      "shakeAt": 0.9,
+      "image": "the winged god of death locked in chains in a dark cell, the Greek king walking away holding a key"
     },
     {
       "text": "Soldiers stopped dying in battle. The war god Ares was so furious, he freed Death himself.",
@@ -130,7 +133,8 @@
       "fx": [
         "flash"
       ],
-      "flashAt": 3.5
+      "flashAt": 3.5,
+      "image": "furious Ares, Greek god of war in bronze armour and crested helmet, on a battlefield where wounded soldiers refuse to fall"
     },
     {
       "text": "So Sisyphus tricked the underworld too, escaped, and lived to old age.",
@@ -154,7 +158,8 @@
           "in": "rise",
           "loop": "pulse"
         }
-      ]
+      ],
+      "image": "old Greek king with golden crown sitting peacefully in a sunny olive garden, laughing"
     },
     {
       "text": "His punishment? Push a giant boulder up a hill forever. Every time it nears the top... it rolls back down. Follow for one legend a day.",
@@ -187,7 +192,9 @@
           "body": "#1d4ed8"
         }
       ],
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "a man in a blue robe pushing an enormous boulder up a steep barren hill in the underworld, gloomy red sky"
     }
-  ]
+  ],
+  "characters": "Sisyphus: cunning Greek king, short grey beard, golden crown, blue robe. Thanatos: pale winged god of death in black robes."
 }

@@ -45,7 +45,8 @@
           "label": "XI"
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "a serpent shedding its skin beside an ancient clay tablet with cuneiform writing"
     },
     {
       "text": "Gilgamesh, king of Uruk, lost his best friend Enkidu, and became terrified of dying.",
@@ -72,7 +73,8 @@
           "delay": 2.5
         }
       ],
-      "particles": "rain"
+      "particles": "rain",
+      "image": "Mesopotamian king with curled black beard grieving over his friend's body in a palace"
     },
     {
       "text": "He crossed the waters of death to find the one man the gods made immortal.",
@@ -106,7 +108,8 @@
         }
       ],
       "particles": "bubbles",
-      "camera": "panRight"
+      "camera": "panRight",
+      "image": "the king crossing dark waters of death in a reed boat with a ferryman"
     },
     {
       "text": "He was told of a thorny plant at the bottom of the sea, that could make an old man young again. Gilgamesh dove down and grabbed it.",
@@ -134,7 +137,8 @@
           "hair": "#111827"
         }
       ],
-      "particles": "bubbles"
+      "particles": "bubbles",
+      "image": "the king diving underwater and grabbing a glowing thorny plant from the seabed"
     },
     {
       "text": "On the way home, he stopped to bathe in a cool pool. While he swam, a snake smelled the plant... and ate it.",
@@ -166,7 +170,8 @@
           "delay": 3.0,
           "body": "#0f766e"
         }
-      ]
+      ],
+      "image": "a snake sliding toward a glowing plant left beside a pool while the king bathes"
     },
     {
       "text": "It shed its skin and slithered away, young again. Gilgamesh sat down and wept. Follow for one legend a day.",
@@ -195,7 +200,9 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "the king weeping on the shore at night while a young snake slithers away"
     }
-  ]
+  ],
+  "characters": "Gilgamesh: Mesopotamian king with long curled black beard, muscular, golden crown, lion skin."
 }

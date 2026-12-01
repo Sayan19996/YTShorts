@@ -2,6 +2,15 @@
 
 The workflow needs one of two posting routes. Add secrets in **GitHub > YTShorts > Settings > Secrets and variables > Actions**.
 
+## Route 0: free Zapier plan (default, no secret needed)
+Webhooks are a paid Zapier feature, so by default each real post creates a GitHub Release named `yt-<id>`
+(title = YouTube title, notes = description, the MP4 attached). One free two-step Zap posts it:
+1. Trigger: **GitHub → New Release**, repo `Sayan19996/YTShorts`.
+2. Action: **YouTube → Upload Video**: Title = release Name, Description = release Body,
+   Video = the release asset's download URL, Privacy = Public, Made for kids = No.
+Dry runs and previews only update the existing `preview` pre-release, so they never post.
+Zapier's free plan checks every 15 minutes, so a video goes live up to 15 minutes after the workflow.
+
 ## Route A: Zapier (recommended, videos can go public right away)
 
 Zapier's YouTube app is verified by Google, so its uploads are not locked to private.
@@ -24,6 +33,17 @@ Needs a Zapier plan that includes Webhooks by Zapier.
    If the OAuth consent screen is left in "Testing", the refresh token expires after 7 days; set it to "In production".
 
 This route sets `containsSyntheticMedia: true` (YouTube's AI disclosure) on each upload.
+
+## Realistic painted scenes (free)
+
+Each scene is painted by a free image model. Without any key, the workflow uses Pollinations' anonymous tier,
+which is heavily rate limited (expect several scenes to fail and reuse a neighbouring image).
+For reliable images, add one of these:
+
+- **Cloudflare Workers AI (recommended, free daily allowance):** create a free Cloudflare account, copy your
+  Account ID from the dashboard, and create an API token with the "Workers AI" template.
+  Add secrets `CF_ACCOUNT_ID` and `CF_API_TOKEN`.
+- **Pollinations:** sign in at https://auth.pollinations.ai for a free token, add secret `POLLINATIONS_TOKEN`.
 
 ## Optional: endless stories
 

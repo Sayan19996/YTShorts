@@ -41,7 +41,8 @@
         }
       ],
       "particles": "stars",
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "Lord Shiva with blue throat meditating in the Himalayas, crescent moon in his hair"
     },
     {
       "text": "Gods and demons agreed to work together, for once. They would churn the ocean of milk to find amrita, the nectar of immortality.",
@@ -66,7 +67,8 @@
           "color": "#facc15"
         }
       ],
-      "particles": "sparkle"
+      "particles": "sparkle",
+      "image": "gods and demons on opposite sides of a cosmic ocean of milk"
     },
     {
       "text": "Their churning rod was a mountain. Their rope was the giant serpent Vasuki.",
@@ -93,7 +95,8 @@
       "fx": [
         "shake"
       ],
-      "shakeAt": 0.6
+      "shakeAt": 0.6,
+      "image": "a mountain used as churning rod with the giant serpent Vasuki as rope, gods and demons pulling"
     },
     {
       "text": "When the mountain began to sink, Vishnu became a giant turtle and held it up on his back.",
@@ -117,7 +120,8 @@
           "delay": 2.0
         }
       ],
-      "particles": "bubbles"
+      "particles": "bubbles",
+      "image": "giant turtle beneath the ocean holding up the sinking mountain on its back"
     },
     {
       "text": "But the first thing out of the ocean was not nectar. It was halahala, a poison so deadly it began to choke all creation.",
@@ -145,7 +149,8 @@
       "fx": [
         "flash"
       ],
-      "flashAt": 3.0
+      "flashAt": 3.0,
+      "image": "dark poisonous smoke rising from the churned ocean, gods recoiling in fear"
     },
     {
       "text": "Shiva drank it all. His wife Parvati held his throat so it went no further. It stayed there, turning his throat blue forever. Follow for one legend a day.",
@@ -166,7 +171,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "Shiva drinking the poison, his throat turning blue, goddess Parvati holding his neck"
     }
-  ]
+  ],
+  "characters": "Shiva: Hindu god with blue skin, matted hair with crescent moon, serpent around neck, tiger skin."
 }

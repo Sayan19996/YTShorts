@@ -46,7 +46,8 @@
         }
       ],
       "camera": "zoomIn",
-      "particles": "sparkle"
+      "particles": "sparkle",
+      "image": "a golden scale weighing a human heart against a white ostrich feather in an Egyptian hall"
     },
     {
       "text": "The jackal-headed god Anubis leads you into the Hall of Two Truths, in front of forty-two judges.",
@@ -71,7 +72,8 @@
           "eyes": "#facc15"
         }
       ],
-      "particles": "sparkle"
+      "particles": "sparkle",
+      "image": "jackal-headed Anubis leading a soul in white linen into a grand Egyptian hall with 42 judges"
     },
     {
       "text": "You must swear you never stole, never lied, never caused anyone pain.",
@@ -87,7 +89,8 @@
           "label": "I SWEAR"
         }
       ],
-      "camera": "zoomIn"
+      "camera": "zoomIn",
+      "image": "a soul in white linen raising a hand and swearing an oath before the Egyptian gods"
     },
     {
       "text": "Then your heart goes on the scale. Against the feather of Ma'at, goddess of truth.",
@@ -120,7 +123,8 @@
           "loop": "pulse",
           "delay": 3.0
         }
-      ]
+      ],
+      "image": "Anubis adjusting a golden scale with a heart on one side and a feather on the other"
     },
     {
       "text": "If your heart is heavy with wrongdoing, it is thrown to Ammit: part crocodile, part lion, part hippo. She eats it, and you vanish forever.",
@@ -152,7 +156,8 @@
       ],
       "shakeAt": 5.0,
       "flashAt": 5.0,
-      "particles": "embers"
+      "particles": "embers",
+      "image": "Ammit the devourer with crocodile head, lion body and hippo legs crouching beside the scale"
     },
     {
       "text": "But if it is as light as the feather, you walk on to paradise. Would yours pass? Follow for one legend a day.",
@@ -178,7 +183,9 @@
         }
       ],
       "particles": "sparkle",
-      "camera": "zoomOut"
+      "camera": "zoomOut",
+      "image": "a soul walking through golden gates into the Field of Reeds at sunrise"
     }
-  ]
+  ],
+  "characters": "Anubis: jackal-headed Egyptian god with black fur and gold collar. Ammit: monster with crocodile head, lion body and hippo legs."
 }

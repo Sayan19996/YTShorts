@@ -1,12 +1,14 @@
 """Publish a rendered Short to YouTube.
 Usage: python scripts/upload.py stories/001-x.json out/001-x.mp4 [--video-url URL]
 
-Two routes, picked by which secrets exist:
+Three routes, picked by which secrets exist:
   1. ZAPIER_HOOK_URL: POSTs {video_url, title, description, tags} to a Zapier "Catch Hook" Zap that runs
      "YouTube: Upload Video". Zapier's YouTube app is Google-verified, so videos can go public.
   2. YT_CLIENT_ID + YT_CLIENT_SECRET + YT_REFRESH_TOKEN: uploads with the YouTube Data API directly.
      Note: Google locks uploads from an unverified Cloud project to PRIVATE until the project passes
      YouTube's API audit. See SETUP.md.
+  3. Neither (default, free Zapier plan): the "yt-<id>" release the workflow just made is picked up by a
+     Zapier "GitHub: New Release" -> "YouTube: Upload Video" Zap.
 """
 import json, os, sys, requests
 
@@ -23,8 +25,10 @@ if os.environ.get("ZAPIER_HOOK_URL"):
         "tags": ",".join(yt["tags"]), "privacy": privacy, "made_for_kids": False, "story_id": story["id"]}, timeout=60)
     r.raise_for_status(); print("Sent to Zapier:", r.status_code); sys.exit(0)
 
-for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
-    if not os.environ.get(k): sys.exit(f"Missing {k} (or set ZAPIER_HOOK_URL). See SETUP.md")
+if not all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+    # route 3 (default, free): the workflow already created a "yt-<id>" GitHub Release, and the
+    # Zapier "GitHub: New Release -> YouTube: Upload Video" Zap posts it within ~15 minutes.
+    print("Posted via GitHub Release; the Zapier 'New Release' Zap uploads it to YouTube."); sys.exit(0)
 
 tok = requests.post("https://oauth2.googleapis.com/token", data={
     "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
