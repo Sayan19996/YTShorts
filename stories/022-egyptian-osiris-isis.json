@@ -1,0 +1,129 @@
+{
+  "id": "022-egyptian-osiris-isis",
+  "culture": "Egyptian",
+  "hook": "KILLED, CUT UP, AND REBORN",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#14b8a6"
+  },
+  "youtube": {
+    "title": "The Egyptian God Who Was Murdered, Cut Into Pieces and Brought Back 🏺 #shorts #mythology",
+    "description": "Set killed his brother Osiris, and Isis gathered the pieces and revived him to rule the afterlife. Source: Plutarch's De Iside et Osiride and the Pyramid Texts.\n\nAnimated with AI-assisted tools.\n\n#egyptianmythology #osiris #isis #set #plutarch #shorts",
+    "tags": [
+      "egyptian mythology",
+      "osiris",
+      "isis",
+      "set",
+      "afterlife",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Osiris was the good king of Egypt. His brother Set was jealous.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a kind Egyptian king on a throne by the Nile"
+    },
+    {
+      "text": "Set tricked him into a beautiful chest, sealed it, and threw it into the Nile.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "pot",
+          "x": 540,
+          "y": 1000,
+          "s": 0.8,
+          "in": "drop",
+          "loop": "bob"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "bubbles",
+      "image": "a sealed golden chest floating down the Nile"
+    },
+    {
+      "text": "His wife Isis searched the world and found the body. But Set cut it into fourteen pieces and scattered them.",
+      "bg": "desert",
+      "props": [
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a desert with scattered pieces of a golden statue"
+    },
+    {
+      "text": "Isis gathered every piece, and with the god Anubis, she wrapped them. The first mummy.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "ribbon",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "Isis wrapping a body in linen with Anubis"
+    },
+    {
+      "text": "She breathed life into him long enough to conceive a son, Horus.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 800,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "bob"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a winged goddess hovering over a body at dawn"
+    },
+    {
+      "text": "Osiris became king of the dead. That is why the Egyptians mummified their dead. Follow for one legend a day.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "Osiris with green skin on a throne in the afterlife"
+    }
+  ],
+  "characters": "Osiris: green-skinned Egyptian god wearing a white crown. Isis: Egyptian goddess with wings. Set: red-eyed god with a long snout."
+}

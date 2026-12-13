@@ -1,0 +1,129 @@
+{
+  "id": "017-hindu-narasimha",
+  "culture": "Hindu",
+  "hook": "HALF MAN, HALF LION",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#f59e0b"
+  },
+  "youtube": {
+    "title": "The God Who Became Half Man, Half Lion to Beat an Unbeatable Demon 🦁 #shorts #mythology",
+    "description": "Vishnu took the form of Narasimha to kill the demon king Hiranyakashipu, who had a boon that no man or beast could kill him. Source: the Bhagavata Purana, Book 7.\n\nAnimated with AI-assisted tools.\n\n#hindumythology #narasimha #vishnu #prahlada #purana #shorts",
+    "tags": [
+      "hindu mythology",
+      "narasimha",
+      "vishnu",
+      "prahlada",
+      "purana",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The demon king Hiranyakashipu was given a boon: no man, beast, god or weapon could kill him.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a powerful demon king on a golden throne"
+    },
+    {
+      "text": "Not by day or night. Not indoors or outdoors. Not on land, water or air.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 900,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a grand palace doorway at twilight"
+    },
+    {
+      "text": "But his own son, Prahlada, worshipped Vishnu. The king demanded: where is your god?",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a young boy devotee praying before an angry king"
+    },
+    {
+      "text": "Prahlada said, he is everywhere. The king struck a pillar, and it split open.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "lightning",
+          "x": 540,
+          "y": 700,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a stone pillar cracking open with golden light"
+    },
+    {
+      "text": "Out came Narasimha: half man, half lion. At dusk, on the threshold, he lifted the king onto his lap.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "cat",
+          "x": 540,
+          "y": 1000,
+          "s": 1.1,
+          "in": "pop",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a lion-headed god with a man's body at a palace doorway at dusk"
+    },
+    {
+      "text": "Not man, not beast. Not day, not night. Every condition kept. How would you escape? Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 900,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a glowing sunset behind a temple doorway"
+    }
+  ],
+  "characters": "Narasimha: Hindu god with a lion's head and mane and a muscular human body. Hiranyakashipu: demon king in golden armor."
+}

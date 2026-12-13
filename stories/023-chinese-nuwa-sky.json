@@ -1,0 +1,128 @@
+{
+  "id": "023-chinese-nuwa-sky",
+  "culture": "Chinese",
+  "hook": "SHE PATCHED THE SKY",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#38bdf8"
+  },
+  "youtube": {
+    "title": "The Goddess Who Patched a Broken Sky With Stones 🌌 #shorts #mythology",
+    "description": "Nuwa melted five-colored stones to mend the broken sky and propped it up with the legs of a giant turtle. Source: the Huainanzi.\n\nAnimated with AI-assisted tools.\n\n#chinesemythology #nuwa #huainanzi #goddess #sky #shorts",
+    "tags": [
+      "chinese mythology",
+      "nuwa",
+      "huainanzi",
+      "goddess",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In Chinese myth, the sky once cracked open and the world began to fall apart.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "lightning",
+          "x": 540,
+          "y": 700,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "rain",
+      "image": "a cracked sky pouring fire and flood onto the earth"
+    },
+    {
+      "text": "Fires raged, floods rose, and wild beasts attacked.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1000,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a burning flooded land under a broken sky"
+    },
+    {
+      "text": "The goddess Nuwa, with the body of a serpent, decided to fix it.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a goddess with a snake body standing on a mountain"
+    },
+    {
+      "text": "She melted five-colored stones in a great fire, and patched the sky.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1000,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "Nuwa melting colorful stones into the sky"
+    },
+    {
+      "text": "She cut off the legs of a giant turtle and used them as pillars to hold it up.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "turtle",
+          "x": 540,
+          "y": 1000,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "bubbles",
+      "image": "a giant turtle whose legs hold up the sky"
+    },
+    {
+      "text": "And that is why the rivers still flow southeast. Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "wave",
+          "x": 540,
+          "y": 1100,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a calm world beneath a patched rainbow sky"
+    }
+  ],
+  "characters": "Nuwa: Chinese goddess with a human torso and a long serpent tail."
+}

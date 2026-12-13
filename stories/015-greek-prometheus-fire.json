@@ -1,0 +1,156 @@
+{
+  "id": "015-greek-prometheus-fire",
+  "culture": "Greek",
+  "hook": "HE STOLE FIRE FROM THE GODS",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#f97316"
+  },
+  "youtube": {
+    "title": "The Titan Who Was Punished Forever for Stealing Fire 🔥 #shorts #mythology",
+    "description": "Prometheus stole fire from Olympus for humans and was chained to a rock while an eagle ate his liver every day. Source: Hesiod, Theogony and Works and Days.\n\nAnimated with AI-assisted tools.\n\n#greekmythology #prometheus #titan #zeus #hesiod #shorts",
+    "tags": [
+      "greek mythology",
+      "prometheus",
+      "zeus",
+      "titan",
+      "fire",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In Greek myth, humans once lived in the cold and dark, with no fire.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1000,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a cold dark ancient Greek village at night with no light"
+    },
+    {
+      "text": "The Titan Prometheus pitied them, and stole a spark from the gods on Olympus.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "left",
+          "loop": "breathe"
+        },
+        {
+          "type": "fire",
+          "x": 760,
+          "y": 1050,
+          "s": 0.5,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a Titan carrying a glowing torch down from Mount Olympus"
+    },
+    {
+      "text": "He hid it inside a hollow fennel stalk and gave it to humanity.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1000,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a fennel stalk with a burning ember handed to grateful villagers"
+    },
+    {
+      "text": "Zeus was furious. He chained Prometheus to a rock in the Caucasus mountains.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "chain",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "drop",
+          "loop": "shake"
+        },
+        {
+          "type": "lightning",
+          "x": 320,
+          "y": 650,
+          "s": 0.6,
+          "in": "pop",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "rain",
+      "image": "Prometheus chained to a mountain cliff under a stormy sky"
+    },
+    {
+      "text": "Every day an eagle came and ate his liver. Every night it grew back.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 800,
+          "s": 0.9,
+          "in": "drop",
+          "loop": "bob"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a giant eagle tearing at the chained Titan on a cliff"
+    },
+    {
+      "text": "Until the hero Heracles shot the eagle and set him free. Would you risk everything for a spark? Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "breathe"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 1200,
+          "s": 0.5,
+          "in": "rise",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a hero breaking chains on a mountain at sunrise"
+    }
+  ],
+  "characters": "Prometheus: bearded Greek Titan with strong build. Zeus: king of the gods with white beard."
+}

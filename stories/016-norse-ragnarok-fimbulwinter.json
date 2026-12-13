@@ -1,0 +1,147 @@
+{
+  "id": "016-norse-ragnarok-fimbulwinter",
+  "culture": "Norse",
+  "hook": "THE WINTER BEFORE THE END",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#7dd3fc"
+  },
+  "youtube": {
+    "title": "Vikings Feared a Three-Year Winter Before the End of the World ❄️ #shorts #mythology",
+    "description": "Norse myth says Fimbulwinter, three winters in a row with no summer, comes before Ragnarok. Source: the Poetic Edda, Voluspa and Vafthrudnismal.\n\nAnimated with AI-assisted tools.\n\n#norsemythology #ragnarok #fimbulwinter #edda #vikings #shorts",
+    "tags": [
+      "norse mythology",
+      "ragnarok",
+      "fimbulwinter",
+      "edda",
+      "vikings",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Vikings told of a winter so long it would signal the end of the world.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "moon",
+          "x": 540,
+          "y": 700,
+          "s": 0.7,
+          "in": "fade",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "snow",
+      "image": "a frozen Viking village under a pale moon"
+    },
+    {
+      "text": "It is called Fimbulwinter: three winters in a row, with no summer between.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "snow",
+      "image": "snow covered mountains and endless blizzards"
+    },
+    {
+      "text": "Snow blows from every direction. The sun and moon are swallowed by wolves.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "wolf",
+          "x": 330,
+          "y": 950,
+          "s": 0.6,
+          "in": "left",
+          "loop": "breathe"
+        },
+        {
+          "type": "sun",
+          "x": 760,
+          "y": 700,
+          "s": 0.5,
+          "in": "fade",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "giant wolves chasing the sun and moon across a dark sky"
+    },
+    {
+      "text": "Brothers kill brothers. Families break. All oaths are forgotten.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "sword",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "two Viking warriors fighting in a frozen field"
+    },
+    {
+      "text": "Then the great war begins: Ragnarok. The gods fall, and the world sinks into the sea.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "wave",
+          "x": 540,
+          "y": 1100,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "bubbles",
+      "image": "the world sinking into dark ocean waves"
+    },
+    {
+      "text": "But from the water, a green new world rises. Would you survive the winter? Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "tree",
+          "x": 540,
+          "y": 1000,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "sway"
+        },
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 650,
+          "s": 0.5,
+          "in": "rise",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a green new world rising from the sea at dawn"
+    }
+  ],
+  "characters": "Vikings: bearded Norse warriors in furs."
+}
