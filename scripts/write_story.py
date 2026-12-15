@@ -1,6 +1,6 @@
-"""Write the next mythology story JSON with Claude when the queue runs low.
+"""Write the next mythology story JSON with Gemini when the queue runs low.
 Usage: python scripts/write_story.py [--min-queue 6]
-Needs ANTHROPIC_API_KEY. Skips quietly if the key is missing or the queue is full.
+Needs GEMINI_API_KEY. Skips quietly if the key is missing or the queue is full.
 """
 import json, os, pathlib, re, sys
 from typing import List, Literal, Optional
@@ -48,9 +48,10 @@ def main():
     queue = [f for f in files if f.stem not in posted]
     if len(queue) >= min_q:
         print(f"Queue has {len(queue)} stories, nothing to write"); return
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print(f"Queue low ({len(queue)}) but ANTHROPIC_API_KEY is not set; add stories by hand"); return
-    import anthropic
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        print(f"Queue low ({len(queue)}) but GEMINI_API_KEY is not set; add stories by hand"); return
+    import requests
     done = [json.loads(f.read_text()) for f in files]
     used = "\n".join(f"- {d['culture']}: {d['hook']}" for d in done)
     cultures = {}
@@ -76,13 +77,27 @@ Stories already made (do not repeat):
 
 Here is a finished example for the format and tone (its keys differ slightly from the schema; follow the schema):
 {example}"""
-    client = anthropic.Anthropic()
-    resp = client.messages.parse(model="claude-opus-5-5", max_tokens=16000,
-                                 output_config={"effort": "medium"},
-                                 messages=[{"role": "user", "content": prompt}], output_format=Story)
-    if resp.stop_reason == "refusal" or resp.parsed_output is None:
-        print("Model declined or returned nothing; skipping this run"); return
-    s = resp.parsed_output
+    prompt += "\n\nReturn ONLY one JSON object with keys: slug, culture, hook, accent, characters, youtube{title,description,tags[]}, scenes[{text,image,bg,camera,particles,fx[],props[{type,x,y,s,in,loop,delay,body}]}]. Use the key \"in\" for the prop entrance."
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    s = None
+    for attempt in range(3):
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                          headers={"x-goog-api-key": key}, timeout=300,
+                          json={"contents": [{"parts": [{"text": prompt}]}],
+                                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9}})
+        if r.status_code != 200:
+            print("Gemini error", r.status_code, r.text[:300]); continue
+        try:
+            raw = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            d = json.loads(raw)
+            for sc in d.get("scenes", []):
+                for pr in sc.get("props", []):
+                    if "in" in pr: pr["in_"] = pr.pop("in")
+            s = Story.model_validate(d); break
+        except Exception as e:
+            print("Bad story JSON, retrying:", str(e)[:200])
+    if s is None:
+        print("Gemini gave no valid story; skipping this run"); return
     n = max([int(f.stem[:3]) for f in files if f.stem[:3].isdigit()] + [0]) + 1
     sid = f"{n:03d}-{re.sub(r'[^a-z0-9]+', '-', s.slug.lower()).strip('-')}"
     out = {"id": sid, "culture": s.culture, "hook": s.hook, "characters": s.characters, "voice": "en-GB-RyanNeural", "palette": {"accent": s.accent},
