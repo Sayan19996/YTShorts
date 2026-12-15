@@ -1,0 +1,129 @@
+{
+  "id": "021-roman-romulus-remus",
+  "culture": "Roman",
+  "hook": "RAISED BY A WOLF",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#ef4444"
+  },
+  "youtube": {
+    "title": "Rome Was Founded by Twins Raised by a Wolf 🐺 #shorts #mythology",
+    "description": "Romulus and Remus were abandoned as babies, nursed by a she-wolf, and founded Rome, though Romulus killed his twin. Source: Livy, Ab Urbe Condita, Book 1.\n\nAnimated with AI-assisted tools.\n\n#romanmythology #romulus #remus #rome #livy #shorts",
+    "tags": [
+      "roman mythology",
+      "romulus",
+      "remus",
+      "rome",
+      "livy",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Rome has a legend: it was founded by twin brothers who were thrown into a river as babies.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "wave",
+          "x": 540,
+          "y": 1100,
+          "s": 1.0,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "bubbles",
+      "image": "twin babies floating in a basket on the Tiber river"
+    },
+    {
+      "text": "A she-wolf found them and nursed them like her own pups.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "wolf",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "pop",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a she-wolf nursing two human babies in a cave"
+    },
+    {
+      "text": "A shepherd raised them. They grew up bold, and learned who their grandfather really was.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "two young shepherds on a Roman hillside"
+    },
+    {
+      "text": "They set out to found a city, but could not agree where. So they watched the sky for a sign.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 800,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "bob"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "twin brothers watching vultures circle in the sky"
+    },
+    {
+      "text": "They quarrelled over the omen, and Romulus killed his brother. He named the city after himself: Rome.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "sword",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a Roman founder with a sword beside a fallen brother"
+    },
+    {
+      "text": "A city built on a wolf's milk and a brother's blood. Follow for one legend a day.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "ancient Rome rising on seven hills at sunrise"
+    }
+  ],
+  "characters": "Romulus and Remus: young Roman men in tunics with dark curly hair."
+}

@@ -1,0 +1,146 @@
+{
+  "id": "020-mesoamerican-hero-twins-xibalba",
+  "culture": "Maya",
+  "hook": "TWINS VS THE LORDS OF DEATH",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#a3e635"
+  },
+  "youtube": {
+    "title": "Two Brothers Beat the Lords of Death at Their Own Game ⚽ #shorts #mythology",
+    "description": "In the Popol Vuh, the Hero Twins Hunahpu and Xbalanque outsmarted the Lords of Xibalba in a ball game and trials. Source: the Popol Vuh, K'iche' Maya.\n\nAnimated with AI-assisted tools.\n\n#mayamythology #popolvuh #herotwins #xibalba #hunahpu #shorts",
+    "tags": [
+      "maya mythology",
+      "popol vuh",
+      "hero twins",
+      "xibalba",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In the Maya Popol Vuh, the Lords of Death ruled the underworld, Xibalba.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 900,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a dark Maya underworld with skull-faced lords"
+    },
+    {
+      "text": "They killed two brothers who played the ball game too loudly above them.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "drop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a Maya ball court with fallen players"
+    },
+    {
+      "text": "Years later, the dead brothers' sons, the Hero Twins, were summoned to Xibalba.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "god",
+          "x": 330,
+          "y": 950,
+          "s": 0.6,
+          "in": "left",
+          "loop": "breathe"
+        },
+        {
+          "type": "god",
+          "x": 760,
+          "y": 950,
+          "s": 0.6,
+          "in": "right",
+          "loop": "breathe",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "two young Maya twin heroes walking toward an underworld gate"
+    },
+    {
+      "text": "The Lords set deadly trials: a house of knives, a house of cold, a house of jaguars.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "sword",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "trial houses filled with obsidian knives and jaguars"
+    },
+    {
+      "text": "The twins survived them all, and tricked the lords with a fake sacrifice, until the lords begged to be sacrificed too.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "fire",
+          "x": 540,
+          "y": 1000,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "the Hero Twins performing a magical trick before the Lords of Death"
+    },
+    {
+      "text": "Then they rose into the sky, and became the sun and the moon. Follow for one legend a day.",
+      "bg": "space",
+      "props": [
+        {
+          "type": "sun",
+          "x": 330,
+          "y": 800,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "pulse"
+        },
+        {
+          "type": "moon",
+          "x": 760,
+          "y": 800,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "pulse",
+          "delay": 0.8
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "two heroes rising into the sky as the sun and moon"
+    }
+  ],
+  "characters": "Hunahpu and Xbalanque: young Maya twins with jade ornaments. Lords of Xibalba: skeletal lords in dark robes."
+}

@@ -1,0 +1,128 @@
+{
+  "id": "019-celtic-cuchulainn-hound",
+  "culture": "Irish",
+  "hook": "THE BOY WHO BECAME A HOUND",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#22c55e"
+  },
+  "youtube": {
+    "title": "The Boy Who Killed a Guard Dog and Had to Become One 🐕 #shorts #mythology",
+    "description": "Setanta killed the smith Culann's guard hound and offered to guard his home himself, earning the name Cu Chulainn, the Hound of Culann. Source: the Ulster Cycle, Tain Bo Cuailnge.\n\nAnimated with AI-assisted tools.\n\n#irishmythology #cuchulainn #celtic #ulstercycle #tain #shorts",
+    "tags": [
+      "irish mythology",
+      "cuchulainn",
+      "celtic",
+      "ulster cycle",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A boy named Setanta was invited to a feast at the smith Culann's home.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 900,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a boy walking toward a smith's hall in Ireland"
+    },
+    {
+      "text": "Culann's huge guard hound was loose in the dark. Setanta heard it charge.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "wolf",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "right",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a gigantic hound running at a boy at night"
+    },
+    {
+      "text": "The boy did not run. He fought, and he killed the hound with his bare hands.",
+      "bg": "fire",
+      "props": [
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a young boy fighting a massive hound in a dark field"
+    },
+    {
+      "text": "Culann mourned his best guard. So Setanta made an oath: I will guard your home myself.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "sword",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a brave boy kneeling before a sad smith"
+    },
+    {
+      "text": "From then on he was Cu Chulainn: the Hound of Culann.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a young Irish hero with a spear at sunrise"
+    },
+    {
+      "text": "A name earned by a promise. What would you promise? Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 900,
+          "s": 0.6,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a hero standing guard over a hall at dawn"
+    }
+  ],
+  "characters": "Cu Chulainn: young Irish hero with dark hair and a spear. Culann: bearded smith."
+}

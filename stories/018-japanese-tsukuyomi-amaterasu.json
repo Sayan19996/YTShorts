@@ -1,0 +1,129 @@
+{
+  "id": "018-japanese-tsukuyomi-amaterasu",
+  "culture": "Japanese",
+  "hook": "THE SUN HID IN A CAVE",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#fb7185"
+  },
+  "youtube": {
+    "title": "The Sun Goddess Hid in a Cave and Plunged the World Into Darkness ☀️ #shorts #mythology",
+    "description": "Amaterasu hid in a cave after her brother Susanoo's rampage and the gods lured her out with a mirror and a dance. Source: the Kojiki (712 CE).\n\nAnimated with AI-assisted tools.\n\n#japanesemythology #amaterasu #susanoo #kojiki #shinto #shorts",
+    "tags": [
+      "japanese mythology",
+      "amaterasu",
+      "susanoo",
+      "kojiki",
+      "shinto",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The Japanese sun goddess Amaterasu lit the whole world.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 800,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a radiant sun goddess glowing over ancient Japan"
+    },
+    {
+      "text": "Then her wild brother Susanoo wrecked her rice fields and her weaving hall.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "left",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "rain",
+      "image": "a storm god destroying rice fields in a rage"
+    },
+    {
+      "text": "Terrified, she hid in a cave and sealed it with a rock. The world went dark.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "mountain",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a sealed cave in a dark mountain, the world in shadow"
+    },
+    {
+      "text": "The gods begged her to come out. Nothing worked.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a crowd of gods pleading outside a dark cave"
+    },
+    {
+      "text": "So the goddess Uzume danced, and the gods roared with laughter. Amaterasu peeked out to see why.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a goddess dancing joyfully while gods laugh"
+    },
+    {
+      "text": "They held up a bright mirror. She saw her own light, and the sun returned. Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 850,
+          "s": 0.9,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a sun goddess stepping out of the cave facing a golden mirror"
+    }
+  ],
+  "characters": "Amaterasu: Japanese sun goddess with long black hair in a white and gold robe. Susanoo: wild storm god."
+}

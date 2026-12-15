@@ -1,0 +1,129 @@
+{
+  "id": "025-greek-orpheus-eurydice",
+  "culture": "Greek",
+  "hook": "DON'T LOOK BACK",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#c084fc"
+  },
+  "youtube": {
+    "title": "He Went to the Underworld for His Wife, Then Looked Back 🎵 #shorts #mythology",
+    "description": "Orpheus charmed Hades with music, but lost Eurydice when he looked back before leaving the underworld. Source: Ovid, Metamorphoses, Book 10, and Virgil, Georgics.\n\nAnimated with AI-assisted tools.\n\n#greekmythology #orpheus #eurydice #hades #ovid #shorts",
+    "tags": [
+      "greek mythology",
+      "orpheus",
+      "eurydice",
+      "hades",
+      "underworld",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Orpheus was the greatest musician in the world. His wife Eurydice died of a snake bite.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "serpent",
+          "x": 540,
+          "y": 1000,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a musician with a lyre mourning beside a fallen woman"
+    },
+    {
+      "text": "So he walked into the underworld, and played his lyre for the king of the dead.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "embers",
+      "image": "a musician playing a lyre before Hades in the underworld"
+    },
+    {
+      "text": "Even Hades wept. He agreed: she may follow you, but you must not look back until you are in the sunlight.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 900,
+          "s": 0.9,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "Hades granting a request on a dark throne"
+    },
+    {
+      "text": "They climbed the dark path. He heard nothing behind him. Not a footstep.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "hand",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "shake"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a man climbing a dark cave path in silence"
+    },
+    {
+      "text": "At the last step, he looked back. Just to be sure.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "eye",
+          "x": 540,
+          "y": 800,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a man turning his head at the cave exit, light behind him"
+    },
+    {
+      "text": "She faded away, forever. One doubt, one glance, one lost love. Follow for one legend a day.",
+      "bg": "under",
+      "props": [
+        {
+          "type": "moon",
+          "x": 540,
+          "y": 900,
+          "s": 0.7,
+          "in": "fade",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a fading ghost woman reaching out in the dark"
+    }
+  ],
+  "characters": "Orpheus: Greek musician with a golden lyre. Eurydice: young woman in a white dress."
+}

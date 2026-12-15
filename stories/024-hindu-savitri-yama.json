@@ -1,0 +1,128 @@
+{
+  "id": "024-hindu-savitri-yama",
+  "culture": "Hindu",
+  "hook": "SHE BEAT DEATH WITH WORDS",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#e879f9"
+  },
+  "youtube": {
+    "title": "The Woman Who Argued With Death Until He Gave Her Husband Back 💬 #shorts #mythology",
+    "description": "Savitri followed Yama, god of death, and won back her husband Satyavan with her wisdom. Source: the Mahabharata, Vana Parva.\n\nAnimated with AI-assisted tools.\n\n#hindumythology #savitri #yama #mahabharata #satyavan #shorts",
+    "tags": [
+      "hindu mythology",
+      "savitri",
+      "yama",
+      "mahabharata",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Savitri married Satyavan, knowing he would die in one year.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a newlywed couple living in a forest hermitage"
+    },
+    {
+      "text": "When the day came, Yama, god of death, took his soul from his body.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "skull",
+          "x": 540,
+          "y": 900,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "the god of death with a noose taking a soul"
+    },
+    {
+      "text": "Savitri followed Yama, step by step, and would not turn back.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "god",
+          "x": 540,
+          "y": 950,
+          "s": 0.7,
+          "in": "left",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a woman following a dark god down a forest path"
+    },
+    {
+      "text": "Yama was moved by her words, and granted her any wish, except her husband's life.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "scroll",
+          "x": 540,
+          "y": 950,
+          "s": 0.8,
+          "in": "pop",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "the god of death listening to a determined woman"
+    },
+    {
+      "text": "So she wished for many sons. A wish that cannot come true without her living husband.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 900,
+          "s": 0.7,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "the god of death realizing he has been outwitted"
+    },
+    {
+      "text": "Yama smiled, and gave Satyavan back. The sharpest tool against death was a clever wish. Follow for one legend a day.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 900,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a husband and wife reunited at sunrise"
+    }
+  ],
+  "characters": "Savitri: Indian princess in a saree. Yama: dark-skinned god of death in red robes."
+}

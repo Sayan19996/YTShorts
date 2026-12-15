@@ -1,0 +1,129 @@
+{
+  "id": "026-norse-sleipnir",
+  "culture": "Norse",
+  "hook": "THE EIGHT-LEGGED HORSE",
+  "voice": "en-GB-RyanNeural",
+  "palette": {
+    "accent": "#a78bfa"
+  },
+  "youtube": {
+    "title": "Odin's Eight-Legged Horse Was Born From a Trick ✨ #shorts #mythology",
+    "description": "Loki changed into a mare to distract a giant's stallion, and later gave birth to Odin's eight-legged horse Sleipnir. Source: the Prose Edda, Gylfaginning.\n\nAnimated with AI-assisted tools.\n\n#norsemythology #sleipnir #odin #loki #proseedda #shorts",
+    "tags": [
+      "norse mythology",
+      "sleipnir",
+      "odin",
+      "loki",
+      "prose edda",
+      "mythology",
+      "legends",
+      "animated story",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The Norse gods needed a wall around Asgard. A stranger offered to build it in one winter.",
+      "bg": "gold",
+      "props": [
+        {
+          "type": "palace",
+          "x": 540,
+          "y": 900,
+          "s": 1.0,
+          "in": "fade",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "snow",
+      "image": "a great wall being built around Asgard"
+    },
+    {
+      "text": "His price was the sun, the moon, and the goddess Freyja. The gods agreed, sure he would fail.",
+      "bg": "sea",
+      "props": [
+        {
+          "type": "sun",
+          "x": 540,
+          "y": 800,
+          "s": 0.7,
+          "in": "fade",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "gods agreeing to a risky bargain"
+    },
+    {
+      "text": "But his huge stallion hauled stone all night. The wall was almost done.",
+      "bg": "night",
+      "props": [
+        {
+          "type": "wolf",
+          "x": 540,
+          "y": 1000,
+          "s": 1.0,
+          "in": "right",
+          "loop": "breathe"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "a giant stallion pulling huge stones at night"
+    },
+    {
+      "text": "Loki turned himself into a mare, and lured the stallion away. The wall was never finished.",
+      "bg": "forest",
+      "props": [
+        {
+          "type": "cat",
+          "x": 540,
+          "y": 1000,
+          "s": 0.9,
+          "in": "pop",
+          "loop": "sway"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a mare luring a stallion into a dark forest"
+    },
+    {
+      "text": "Months later, Loki returned with a foal: grey, with eight legs. Sleipnir.",
+      "bg": "dawn",
+      "props": [
+        {
+          "type": "bird",
+          "x": 540,
+          "y": 900,
+          "s": 0.8,
+          "in": "rise",
+          "loop": "bob"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "sparkle",
+      "image": "a grey eight-legged foal in a meadow"
+    },
+    {
+      "text": "Odin rode him across sea and sky, faster than any horse. Follow for one legend a day.",
+      "bg": "storm",
+      "props": [
+        {
+          "type": "lightning",
+          "x": 540,
+          "y": 700,
+          "s": 0.7,
+          "in": "pop",
+          "loop": "pulse"
+        }
+      ],
+      "camera": "zoomIn",
+      "particles": "stars",
+      "image": "Odin riding an eight-legged horse across the sky"
+    }
+  ],
+  "characters": "Sleipnir: grey horse with eight legs. Odin: one-eyed old god with a blue cloak. Loki: red-haired trickster."
+}
