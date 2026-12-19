@@ -47,7 +47,7 @@ For reliable images, add one of these:
 
 ## Optional: endless stories
 
-Add `ANTHROPIC_API_KEY` and the workflow asks Claude for a new story whenever fewer than 6 are queued.
+Add a `GEMINI_API_KEY` secret and the workflow asks Gemini for a new story whenever fewer than 6 are queued.
 Without it, the 14 stories in `stories/` last one week at 2 per day, and the run fails with a warning when the queue is empty.
 
 ## Test without posting
